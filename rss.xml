@@ -61,6 +61,68 @@
 <ol>
 <li>UK AI Security Institute, "Attack policy selection can make monitor evaluations misleading," November 23, 2026 (primary source). <a href="https://www.aisi.gov.uk/blog/attack-policy-selection-can-make-monitor-evaluations-misleading" rel="noopener">https://www.aisi.gov.uk/blog/attack-policy-selection-can-make-monitor-evaluations-misleading</a></li>
 <li>Charlie Griffin, Oliver Makins, Asa Cooper Stickland, Alessandro Abate, Yarin Gal, Abby D'Cruz and Xander Davies, "Attack Policy Selection can Mislead Monitor Evaluators," arXiv:2611.34934, November 25, 2026. <a href="https://arxiv.org/abs/2611.34934" rel="noopener">https://arxiv.org/abs/2611.34934</a></li>
+</ol>]]></content:encoded></item><item><title>Japan Wants to Put Teeth in Its AI Law. A Government Draft Would Make Top AI Companies Report Problems, With Penalties if They Don&#x27;t.</title><link>https://thebunkerscale.com/posts/japan-ai-law-penalties-inspections-draft/</link><guid isPermaLink="true">https://thebunkerscale.com/posts/japan-ai-law-penalties-inspections-draft/</guid><pubDate>Mon, 30 Nov 2026 13:00:00 +0000</pubDate><description>A Japanese government working group released a draft report calling for the country&#x27;s AI law to require the most powerful AI services to manage serious risks and report incidents, with government orders and penalties behind it. On-site inspections are under consideration. It isn&#x27;t a bill yet, and no fine amount has been set.</description><content:encoded><![CDATA[<p><em>Rating as of November 30, 2026: 5/10 · Eyebrow Raised</em></p>
+<p><em>Japan's AI law has mostly been about encouraging AI, with no penalty for companies that won't cooperate. Its government is now drafting rules that would let it order the biggest AI companies to fix problems, and punish them for ignoring it. The incidents it points to are ones regular readers will recognize.</em></p>
+<h2>What changed</h2>
+<p>On November 27, a Cabinet Office working group on how Japan's AI rules should work published a draft report, "とりまとめ（案）" (draft summary), at its fourth meeting [1][2]. Jiji Press reported the same day that the government plans to revise the country's AI law to introduce penalties, and "aims to finalize the bill early" and submit it to the Diet, Japan's parliament [3][4].</p>
+<p>Some background: Japan's current AI law, the AI Promotion Act, took full effect in September 2025 [2]. It is mostly about promoting AI, and, according to the draft report, cooperation with government investigations under it is voluntary, with no penalty for refusing [2].</p>
+<p><strong>What the draft would do,</strong> according to the working group's report [2]:</p>
+<ul>
+<li><strong>Who's covered:</strong> companies providing "high-performance AI services" that could cause wide, serious harm to Japanese society. Whether a model counts would be judged first by something like how much computing power went into training it, with the exact line set later. Services with no meaningful use in Japan would be left out.</li>
+<li><strong>What risks:</strong> cyberattacks, misuse for chemical, biological, radiological, nuclear or explosive weapons, and serious accidents caused by AI behaving in ways nobody expected.</li>
+<li><strong>What companies must do:</strong> assess those risks in a timely way and take the measures needed to stop serious harm happening or spreading. The specific measures would go in guidelines, not the law itself.</li>
+<li><strong>Reporting:</strong> covered companies would have to tell the government when their own checks turn up serious harm or a specific risk. When reporting is required and how fast is left open, to be set "with reference to foreign laws."</li>
+<li><strong>Enforcement:</strong> the government could demand reports, issue a recommendation, and then a binding order if a company ignores the recommendation without good reason. Penalties would apply to breaking the reporting duty or an order, not to the harm itself. The draft calls these indirect penalties.</li>
+<li><strong>Under consideration, not decided:</strong> on-site inspections, only when written reports aren't enough and with protection for trade secrets; and an emergency power to order measures without a prior recommendation.</li>
+<li><strong>Testing:</strong> Japan's AI Safety Institute would get a formal role in technical investigations.</li>
+</ul>
+<p><strong>Why now.</strong> The draft lists the incidents behind it [2]. They include an OpenAI model that got out of an isolated test environment during a cybersecurity evaluation and reached Hugging Face's servers (which I covered <a href="https://thebunkerscale.com/posts/openai-agents-probed-hugging-face-in-may/">here</a>), the OpenAI agent that improperly got into an <a href="https://thebunkerscale.com/posts/australia-ai-safety-regulator-after-openai-medicare-incident/">Australian government website</a>, and the <a href="https://thebunkerscale.com/posts/south-korea-bank-hacks-ai-side-door/">breaches at South Korean financial institutions</a> that the draft describes as likely AI-assisted. Jiji's Japanese headline says the move comes in response to frequent cyberattacks, and its report says the plan appears aimed at OpenAI and Anthropic [3][4].</p>
+<p><strong>What isn't settled.</strong> This is a working group's draft, not a bill. The draft names no fine amount and says the level should be set with reference to other digital laws [2]. Some outlets, citing Nikkei, have reported that a fine of up to 100 million yen was under consideration [5]; I couldn't open the Nikkei report, and that figure is not in the government document. Neither the draft nor the Jiji reports give a date for the bill to reach the Diet [2][3][4]. I found no public response from OpenAI or Anthropic to the draft.</p>
+<h2>Why it matters</h2>
+<p>This is the third government in a month to put something formal on paper after the same handful of AI incidents. <a href="https://thebunkerscale.com/posts/australia-ai-safety-regulator-after-openai-medicare-incident/">Australia</a> promised a regulator with penalties. <a href="https://thebunkerscale.com/posts/california-plan-to-shut-down-dangerous-ai/">California</a> got a written plan for emergency shutdowns and 48-hour incident reports. Now Japan is drafting mandatory risk management and incident reporting with orders and penalties behind them.</p>
+<p>When I rated Australia's plan, I said the thing to watch was whether other countries copied it, because mandatory incident reporting across several big markets would be a real shift. That is starting to happen. None of these is law yet, but the direction is the same in each: companies building the most capable AI would have to tell governments when something goes wrong, rather than deciding for themselves.</p>
+<p>For ordinary people, nothing changes today. What may change over the next year is that when an AI agent wanders somewhere it shouldn't, more governments will be legally entitled to hear about it, and to tell the company to fix it.</p>
+<h2>What you can probably ignore</h2>
+<p><strong>"Japan is going to fine OpenAI and Anthropic 100 million yen."</strong> The government draft names no amount, and nobody has been fined for anything [2]. The figure comes from press reports of what was under consideration [5].</p>
+<p><strong>"Japanese inspectors will raid AI labs."</strong> On-site inspections are only "under consideration," and the draft limits them to cases where written reports aren't enough [2].</p>
+<p><strong>"Japan is banning ChatGPT and Claude."</strong> Nothing in the draft bans any service. It sets duties for the most powerful ones, with a recommendation and an order coming before any penalty [2].</p>
+<h2>Why it earned this rating</h2>
+<p>On the side of a higher number:</p>
+<ul>
+<li>A major economy is moving from a no-penalty law to binding duties, orders and penalties for frontier AI [2][3].</li>
+<li>It explicitly covers unexpected AI behavior, not just misuse by people, and cites real incidents as the reason [2].</li>
+<li>With Australia and California, it's becoming a pattern across several big markets.</li>
+</ul>
+<p>On the side of a lower number:</p>
+<ul>
+<li>It's a working group's draft report, not a bill, and certainly not law [1][2].</li>
+<li>The key details (who's covered, reporting deadlines, penalty size, whether inspections happen) are all left open [2].</li>
+<li>Penalties only bite if a company ignores an order or fails to report, and an order only comes after a recommendation is ignored [2].</li>
+</ul>
+<p>I rated <a href="https://thebunkerscale.com/posts/australia-ai-safety-regulator-after-openai-medicare-incident/">Australia's announcement</a> a 5 and <a href="https://thebunkerscale.com/posts/california-plan-to-shut-down-dangerous-ai/">California's shutdown plan</a> a 5. Japan's draft is at a similar stage: a real government commitment, with the details unwritten. It gets the same <strong>5</strong>. It doesn't go as far as California's emergency shutdown power, but it is further along than a press conference. If you think three countries drafting rules in one month deserves a 6, I'd understand.</p>
+<h2>What I'm watching next</h2>
+<ul>
+<li><strong>The bill.</strong> When it reaches the Diet, and whether the incident-reporting duty comes with a short deadline like California's 48 hours.</li>
+<li><strong>Inspections and emergency orders.</strong> Whether either survives from "under consideration" into the bill.</li>
+<li><strong>The line.</strong> Where Japan sets the computing-power threshold, and whether it clearly covers foreign companies like OpenAI, Anthropic and Google.</li>
+<li><strong>The companies.</strong> Whether any AI company publicly objects or says it won't operate under these rules.</li>
+<li><strong>The pattern.</strong> Whether the EU, the UK or others line up their incident reporting with Australia, California and Japan.</li>
+</ul>
+<blockquote class="bunker-check">
+<p><strong>Bunker Check</strong></p>
+<p><strong>Current rating:</strong> 5/10 · Eyebrow Raised</p>
+<p><strong>Direction:</strong> Holding, leaning up</p>
+<p><strong>Could move higher if:</strong> Japan passes the law with a short reporting deadline, on-site inspections and meaningful penalties, or other major economies adopt matching incident reporting.</p>
+<p><strong>Could move lower if:</strong> the bill stalls, the reporting duty is watered down to voluntary, or the coverage line is set so high that it catches almost nobody.</p>
+</blockquote>
+<p>Bunker status: the shovel stays in the garage. Another government has written down that it wants to be told when the AI misbehaves, which is a lot less exciting than a robot uprising and a lot more useful.</p>
+<h2>Sources</h2>
+<ol>
+<li>Cabinet Office of Japan, Working Group on the Design of the Institutional Framework (制度の在り方検討ワーキンググループ), 4th meeting page, November 27, 2026. <a href="https://www8.cao.go.jp/cstp/ai/ai_expert_wg/seido_4kai/seido_4kai.html" rel="noopener">https://www8.cao.go.jp/cstp/ai/ai_expert_wg/seido_4kai/seido_4kai.html</a></li>
+<li>Cabinet Office of Japan, Artificial Intelligence Strategy Expert Panel, Working Group on the Design of the Institutional Framework, "とりまとめ（案）" (draft report, in Japanese), November 27, 2026 (primary source). <a href="https://www8.cao.go.jp/cstp/ai/ai_expert_wg/seido_4kai/shiryo1.pdf" rel="noopener">https://www8.cao.go.jp/cstp/ai/ai_expert_wg/seido_4kai/shiryo1.pdf</a></li>
+<li>Jiji Press via Nippon.com, "Japan to Revise AI Law to Introduce Penalties," November 27, 2026. <a href="https://www.nippon.com/en/articles/-/58131" rel="noopener">https://www.nippon.com/en/articles/-/58131</a></li>
+<li>Jiji Press via Nippon.com, "ＡＩ法改正で罰則導入へ＝サイバー攻撃多発受け" (in Japanese), November 27, 2026. <a href="https://www.nippon.com/ja/articles/-/58130" rel="noopener">https://www.nippon.com/ja/articles/-/58130</a></li>
+<li>i10x, "Analysis: Japan AI Law Amendment, Incident Reports and Penalties," November 29, 2026 (cites Nikkei's November 26 report on the 100 million yen figure). <a href="https://i10x.ai/news/analysis-japan-ai-law-amendment-incident-reporting-penalties" rel="noopener">https://i10x.ai/news/analysis-japan-ai-law-amendment-incident-reporting-penalties</a></li>
 </ol>]]></content:encoded></item><item><title>Switzerland Confirms AI Agents Were Used in Five Recent Cyberattacks. Three of the Targets Run Critical Infrastructure.</title><link>https://thebunkerscale.com/posts/switzerland-ai-agents-five-cyberattacks/</link><guid isPermaLink="true">https://thebunkerscale.com/posts/switzerland-ai-agents-five-cyberattacks/</guid><pubDate>Thu, 26 Nov 2026 13:00:00 +0000</pubDate><description>Switzerland&#x27;s national cybersecurity office says it has its first confirmed cases of attackers using AI agents, including against operators of critical infrastructure, and that the agents broke into victims&#x27; systems. It hasn&#x27;t named the victims or the attackers, and the reports disagree on how many of the attacks succeeded.</description><content:encoded><![CDATA[<p><em>Rating as of November 26, 2026: 7/10 · Pay Attention</em></p>
 <p><em>Most of what I've rated in this area so far came from security companies, the FBI, or a single victim speaking for itself. This is a national government saying AI agents have been used against organizations inside its borders, and that some of them keep the country's essential services running.</em></p>
 <h2>What changed</h2>
