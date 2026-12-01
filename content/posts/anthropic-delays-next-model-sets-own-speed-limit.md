@@ -1,12 +1,12 @@
 ---
 title: Anthropic Pushed Its Next Big Model Back to January and Gave Itself a Speed Limit. OpenAI Wants Limits Too, Just Not From Government.
 date: 2026-12-01
-rating: 5
+rating: 7
 slug: anthropic-delays-next-model-sets-own-speed-limit
 type: Safety Watch
 description: Anthropic's CEO says the company delayed training its next frontier model by at least six weeks and won't use new frontier models to speed up AI research for their first 14 days. He wants Congress to make waiting periods like that mandatory. OpenAI published its own call for limits the same day, aimed at labs, not lawmakers.
 ---
-*Rating as of December 1, 2026: 5/10 · Eyebrow Raised*
+*Rating as of December 1, 2026: 7/10 · Pay Attention*
 
 *Two of the biggest AI labs said, on the same day, that the race needs a speed limit. One of them also put on the brakes itself. That's worth knowing, and it's also worth reading the fine print.*
 
@@ -64,7 +64,7 @@ On the side of a lower number:
 - These are essays and voluntary steps, not law. The 14-day window is short by Amodei's own standard, and outsiders can't yet check it.
 - OpenAI made no new commitment beyond publishing a measurement.
 
-This sits right next to [Anthropic's earlier delay to lock the vault](/posts/anthropic-ipo-filing-delayed-training-to-lock-the-vault/), which I rated 5. This one goes further (a named waiting period and a call for government power), but it's still a lab tightening its own controls, so I landed on a **5**. I didn't treat it as reason to lower the rating on [Anthropic nearing its own AI-acceleration line](/posts/anthropic-may-imminently-meet-its-own-ai-acceleration-threshold/): that post said it could come down if Anthropic added clear human checkpoints that outsiders can verify, and this is a promising start that nobody outside can verify yet. You may reasonably read it as more reassuring than I do.
+This goes further than [Anthropic's earlier delay to lock the vault](/posts/anthropic-ipo-filing-delayed-training-to-lock-the-vault/), which I rated 5: that one was about protecting the model from theft, while this one puts a named waiting period on AI building AI itself, the exact risk this blog has rated 8 twice, and asks Congress to make waiting periods mandatory. That is why I landed on a **7**, even though the steps are voluntary and nobody outside can verify them yet. I didn't treat it as reason to lower the rating on [Anthropic nearing its own AI-acceleration line](/posts/anthropic-may-imminently-meet-its-own-ai-acceleration-threshold/): that post said it could come down if Anthropic added clear human checkpoints that outsiders can verify, and this is a promising start that nobody outside can verify yet. You may reasonably read it as more reassuring than I do.
 
 ## What I'm watching next
 
@@ -76,7 +76,7 @@ This sits right next to [Anthropic's earlier delay to lock the vault](/posts/ant
 
 > **Bunker Check**
 >
-> **Current rating:** 5/10 · Eyebrow Raised
+> **Current rating:** 7/10 · Pay Attention
 >
 > **Direction:** Holding
 >
