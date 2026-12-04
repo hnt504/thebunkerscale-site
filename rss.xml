@@ -1,9 +1,80 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <?xml-stylesheet type="text/css" href="/rss.css"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
-<channel><title>The Bunker Scale</title><link>https://thebunkerscale.com/</link><description>A plain-English AI safety publication that rates AI developments on a 0 to 10 scale, from Background Noise to Get in the Bunker. What changed. Why it matters. What you can probably ignore.</description><language>en-us</language><lastBuildDate>Thu, 03 Dec 2026 13:00:00 +0000</lastBuildDate>
+<channel><title>The Bunker Scale</title><link>https://thebunkerscale.com/</link><description>A plain-English AI safety publication that rates AI developments on a 0 to 10 scale, from Background Noise to Get in the Bunker. What changed. Why it matters. What you can probably ignore.</description><language>en-us</language><lastBuildDate>Fri, 04 Dec 2026 13:00:00 +0000</lastBuildDate>
 <atom:link href="https://thebunkerscale.com/rss.xml" rel="self" type="application/rss+xml"/><image><url>https://thebunkerscale.com/assets/icon-512.png</url><title>The Bunker Scale</title><link>https://thebunkerscale.com/</link></image>
-<item><title>The NSA Just Issued an AI Encryption Warning. Here&#x27;s What It Actually Means.</title><link>https://thebunkerscale.com/posts/nsa-ai-encryption-warning/</link><guid isPermaLink="true">https://thebunkerscale.com/posts/nsa-ai-encryption-warning/</guid><pubDate>Thu, 03 Dec 2026 13:00:00 +0000</pubDate><description>The NSA, CISA and the White House cyber office say recent discoveries by AI companies affect the security of some encryption now in use, and that government and industry need to speed up the move to quantum-resistant systems. They also say the advances are not an immediate, widespread threat.</description><content:encoded><![CDATA[<p><em>Rating as of December 3, 2026: 7/10 · Pay Attention</em></p>
+<item><title>DoorDash Says Attackers Used &quot;Automated AI Tools&quot; to Get at Customer and Driver Information. Here&#x27;s What Was and Wasn&#x27;t Exposed.</title><link>https://thebunkerscale.com/posts/doordash-ai-tools-customer-data/</link><guid isPermaLink="true">https://thebunkerscale.com/posts/doordash-ai-tools-customer-data/</guid><pubDate>Fri, 04 Dec 2026 13:00:00 +0000</pubDate><description>DoorDash says unauthorized actors used automated AI tools to get into information about its users, mostly names, emails, phone numbers and delivery addresses, in the U.S., Canada, Australia and New Zealand. Payment cards, full bank details and passwords were not accessed. DoorDash hasn&#x27;t said how many people are affected or exactly what the AI did.</description><content:encoded><![CDATA[<p><em>Rating as of December 4, 2026: 6/10 · Eyebrow Raised</em></p>
+<p><em>Most of the AI-assisted break-ins I've rated so far hit governments, universities and companies you've never heard of. This one hit an app a lot of you have on your phone.</em></p>
+<h2>What changed</h2>
+<p>DoorDash, the food delivery company, has posted a notice saying that "In November, we discovered that unauthorized actors used AI tools to gain access to information about our users" [1]. The notice says: "Our investigation indicates unauthorized actors used automated AI tools to gain access" [1]. CNN reports DoorDash disclosed the incident on Thursday, December 3 [2].</p>
+<p>Here's what DoorDash itself says [1]:</p>
+<ul>
+<li><strong>What was accessed:</strong> "The vast majority was contact information such as names, email addresses, phone numbers, and delivery addresses or drop-off locations."</li>
+<li><strong>Drivers:</strong> for "a relatively small subset of Dashers" (DoorDash's delivery drivers), the number of deliveries made or assigned, the date of their first delivery and "certain referral bonus amounts" may also have been accessed.</li>
+<li><strong>What wasn't:</strong> "No full bank account information, payment card information or passwords were accessed." For Dashers, the notice adds that no government ID numbers or driver's license information were accessed.</li>
+<li><strong>The response:</strong> DoorDash says it shut down the access, "quickly patched the affected systems," brought in an independent cybersecurity firm, and is coordinating with law enforcement.</li>
+<li><strong>Who did it:</strong> DoorDash says it has "no evidence to indicate the identity or motive of the unauthorized actors."</li>
+<li><strong>What it says about AI:</strong> "AI is changing how attacks happen and how companies defend against them." It says it "was already using AI to find and fix vulnerabilities" and is expanding that work.</li>
+</ul>
+<p>CNN reports that customers in the U.S., Canada, Australia and New Zealand were affected, and that DoorDash did not say how many [2]. A DoorDash spokesperson gave Newsweek the same line about AI changing how attacks happen [3].</p>
+<p>What we <strong>don't</strong> know:</p>
+<ul>
+<li><strong>How many people.</strong> No count from DoorDash [1][2].</li>
+<li><strong>How they got in.</strong> DoorDash says it "closed the vulnerability" but hasn't said what it was [1].</li>
+<li><strong>What the AI actually did.</strong> "Automated AI tools" could mean anything from an AI agent that found and used the hole largely on its own to a human hacker using AI to speed up ordinary scanning. DoorDash hasn't said which tool or how much a person was steering [1][2].</li>
+<li><strong>Whether the data was copied out.</strong> DoorDash's notice says information was "accessed" [1]. It doesn't say whether it was downloaded or how much.</li>
+</ul>
+<h2>Why it matters</h2>
+<p>For months, the AI hacking stories on this site have mostly come from security firms describing attacks on organizations they mostly don't name, or from governments describing attacks on themselves. DoorDash is different in one plain way: it is a company ordinary people give their home addresses to, and it is telling those people, in its own notice, that AI tools were part of how attackers got to that information [1].</p>
+<p>The information itself is the kind that matters most for scams. A name, phone number, email and delivery address is exactly what someone needs to send you a convincing "your order has a problem" text. DoorDash makes this point itself: "AI can make scam messages more polished, so a clean message isn't proof it's real" [1].</p>
+<p>What to do, if you use DoorDash:</p>
+<ul>
+<li><strong>Be suspicious of messages that claim to be from DoorDash,</strong> especially ones asking you to click a link, "verify your account," or share a password or sign-in code. DoorDash says it "will never ask you to share your password" [1].</li>
+<li><strong>If something looks off, go through the app,</strong> not the link or phone number in the message [1].</li>
+<li><strong>You don't need to change your password because of this,</strong> since DoorDash says passwords weren't accessed [1]. If you reuse it elsewhere, though, this is a fine excuse to stop.</li>
+<li>DoorDash has set up an incident line: +1-833-918-5951 (toll-free in the U.S. and Canada) or +1-214-393-3323 (international), with engagement number B177701 [1].</li>
+</ul>
+<h2>What you can probably ignore</h2>
+<p><strong>"Hackers stole DoorDash customers' credit cards."</strong> DoorDash says payment card information, full bank account information and passwords were not accessed [1].</p>
+<p><strong>"An AI broke into DoorDash all by itself."</strong> DoorDash says "automated AI tools" were used [1]. It hasn't said an AI agent ran the attack on its own, and nobody has published how much a human was directing it.</p>
+<p><strong>"Your home address is now on the dark web."</strong> Delivery addresses were among the information accessed [1], but DoorDash hasn't said the data was copied out, sold or published, and I haven't seen anyone show that it was.</p>
+<h2>Why it earned this rating</h2>
+<p>On the side of a higher number:</p>
+<ul>
+<li>The victim is a widely used consumer company, and it named AI tools as part of the attack in its own notice [1].</li>
+<li>Real people's names, phone numbers, emails and delivery addresses were accessed, across four countries [1][2].</li>
+<li>It's one more data point in a steady run of AI-assisted break-ins this autumn, now reaching everyday consumer services, not just governments and specialist targets.</li>
+</ul>
+<p>On the side of a lower number:</p>
+<ul>
+<li>No financial data, passwords or government IDs were accessed [1].</li>
+<li>DoorDash hasn't said how many people are affected or how the AI was used, so we can't tell whether AI did anything a skilled human couldn't [1][2].</li>
+<li>The hole is patched and no attacker has been identified [1].</li>
+<li>Food delivery companies have been breached plenty of times before without any AI involved. The AI part is what's new, and it's the least explained part.</li>
+</ul>
+<p>I put this at <strong>6</strong>, level with <a href="https://thebunkerscale.com/posts/european-commission-ai-cyberattack/">the European Commission attack</a>: a major victim confirming on the record that AI tools were used, real personal data accessed, and very little detail on what the AI actually did. It sits below <a href="https://thebunkerscale.com/posts/switzerland-ai-agents-five-cyberattacks/">Switzerland's five confirmed AI agent attacks</a> at 7, which included critical infrastructure, and well below <a href="https://thebunkerscale.com/posts/canada-britain-us-ai-enabled-attacks-on-government/">the attacks on Canada, Britain and the U.S. governments</a> at 8, where public services went offline. If you'd go higher because this is your personal address and not a government's payroll system, I understand that, and it's the direction this would move if the count turns out to be very large.</p>
+<h2>What I'm watching next</h2>
+<ul>
+<li><strong>The count.</strong> How many customers and Dashers were affected, which DoorDash may have to report to regulators in some states and countries.</li>
+<li><strong>The method.</strong> Any technical account of the vulnerability and of what the "automated AI tools" did, and whether a person was steering.</li>
+<li><strong>Whether the data was taken.</strong> "Accessed" and "copied out" are different things. Any sign of the data being sold or used in scams would matter.</li>
+<li><strong>Copycat scams.</strong> Phishing texts and emails pretending to be DoorDash over the next few weeks.</li>
+<li><strong>Other consumer companies.</strong> Whether more household-name services start disclosing AI-assisted break-ins, which would say this has moved from a specialist problem to an everyday one.</li>
+</ul>
+<blockquote class="bunker-check">
+<p><strong>Bunker Check</strong></p>
+<p><strong>Current rating:</strong> 6/10 · Eyebrow Raised</p>
+<p><strong>Direction:</strong> Holding</p>
+<p><strong>Could move higher if:</strong> the number affected turns out to be very large, the data shows up for sale or in scams, or a technical account shows an AI agent found and used the hole largely on its own.</p>
+<p><strong>Could move lower if:</strong> the AI turns out to have played only a minor supporting role, or the affected group is small.</p>
+</blockquote>
+<p>Bunker status: the shovel stays in the garage. The canned goods are fine. If a text says your pad thai needs "account verification," though, it's one to delete.</p>
+<h2>Sources</h2>
+<ol>
+<li>DoorDash, "What to know about a recent DoorDash security incident," Dasher help center, accessed December 4, 2026 (primary source). <a href="https://help.doordash.com/en-us/dashers/article/dx-november-2026-security-incident" rel="noopener">https://help.doordash.com/en-us/dashers/article/dx-november-2026-security-incident</a></li>
+<li>Laura Sharman, CNN, "DoorDash says customer data exposed in AI-assisted breach," December 4, 2026, via Yahoo News. <a href="https://www.yahoo.com/news/us/articles/doordash-says-customer-data-exposed-051643365.html" rel="noopener">https://www.yahoo.com/news/us/articles/doordash-says-customer-data-exposed-051643365.html</a></li>
+<li>Anna Commander, Newsweek, "DoorDash AI cyberattack exposes customer data: What's at risk?" December 4, 2026, via Yahoo News. <a href="https://www.yahoo.com/news/us/articles/doordash-ai-cyberattack-exposes-customer-004401558.html" rel="noopener">https://www.yahoo.com/news/us/articles/doordash-ai-cyberattack-exposes-customer-004401558.html</a></li>
+</ol>]]></content:encoded></item><item><title>The NSA Just Issued an AI Encryption Warning. Here&#x27;s What It Actually Means.</title><link>https://thebunkerscale.com/posts/nsa-ai-encryption-warning/</link><guid isPermaLink="true">https://thebunkerscale.com/posts/nsa-ai-encryption-warning/</guid><pubDate>Thu, 03 Dec 2026 13:00:00 +0000</pubDate><description>The NSA, CISA and the White House cyber office say recent discoveries by AI companies affect the security of some encryption now in use, and that government and industry need to speed up the move to quantum-resistant systems. They also say the advances are not an immediate, widespread threat.</description><content:encoded><![CDATA[<p><em>Rating as of December 3, 2026: 7/10 · Pay Attention</em></p>
 <p><em>When the NSA, the nation's cyber defense agency and the White House cyber office put their names on the same statement about AI and encryption, I read it twice. Then I read what Britain's cyber agency said the day before, which is a large part of why this lands at a 7 and not higher.</em></p>
 <h2>What changed</h2>
 <p><strong>The U.S. government said, in writing, that AI has started solving math problems with real consequences for encryption.</strong> In a joint statement dated December 2, the Office of the National Cyber Director, the NSA and CISA say the latest frontier models "have demonstrated the capability to solve some of the most complex and previously unsolved problems in the field of mathematics," and that American AI companies "have disclosed discoveries that impact the security of some cryptography currently in use" [1].</p>
