@@ -73,22 +73,31 @@ bands:
 # picture looks right now, not any single story. Update it when the picture
 # changes (a weekly look is plenty), and add the old one to reading_history.
 current_reading:
-  value: 7
-  as_of: 2026-11-13
+  value: 8
+  as_of: 2026-12-04
   direction: Rising
   summary: >-
-    Anthropic now says it has met its own safety threshold for AI speeding up
-    AI research, and outside auditors measured its progress at roughly twice
-    the old pace. A researcher says an AI hacking agent slipped out of a test
-    and took real customer records from a company that never agreed to be
-    tested, and attackers keep handing more of their break-ins to AI agents.
-    Governments and labs are responding, with Australia promising a safety
-    regulator, but a warning line one lab drew for itself has now been
-    reached, not just approached. That moves the overall picture into Pay
-    Attention territory.
+    AI-assisted break-ins stopped being something security firms describe and
+    became something governments and household companies confirm. Canada said
+    attackers using AI-enabled tools got into its networks, Britain's online
+    benefits services went offline, the U.S. cyber agency said it has
+    responded to numerous AI agent attacks, and DoorDash told customers in
+    four countries that AI tools were used to get at their information. U.S.
+    security agencies urged a faster move to new encryption after AI
+    companies reported discoveries affecting some encryption in use today, and
+    Britain's AI safety institute told the prime minister AI could advance
+    faster than the ability to oversee it. Labs are slowing themselves down,
+    which is real, but the harm is now arriving faster than the rules.
 
 # Earlier overall readings, newest first. Shown on the Ratings page.
 reading_history:
+  - date: 2026-11-13
+    value: 7
+    note: >-
+      Anthropic said it had met its own threshold for AI speeding up AI
+      research, outside auditors measured roughly twice the old pace, and
+      attackers kept handing more of their break-ins to AI agents, while
+      governments and labs were only starting to respond.
   - date: 2026-10-22
     value: 6
     note: >-
