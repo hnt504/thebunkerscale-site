@@ -10,6 +10,8 @@ description: The NSA, CISA and the White House cyber office say recent discoveri
 
 *When the NSA, the nation's cyber defense agency and the White House cyber office put their names on the same statement about AI and encryption, I read it twice. Then I read what Britain's cyber agency said the day before, which is a large part of why this lands at a 7 and not higher.*
 
+Update, December 6: Anthropic and OpenAI have now said publicly that they were the two labs behind the December 2 warning. In a joint statement published December 5, they say researchers at each company separately found weaknesses in some of the cryptography that protects the internet while testing unreleased models, reported them promptly to the U.S. government, and are pulling their own move to post-quantum cryptography forward to the first half of 2027. They also say the weaknesses do not affect NIST's post-quantum standards and are not an immediate threat to the public. I covered what that confirmation changes, and the separate reporting that the government asked the labs to pause the work, in [a follow-up post](/posts/openai-anthropic-confirm-crypto-weaknesses/). This post stays at 7/10.
+
 ## What changed
 
 **The U.S. government said, in writing, that AI has started solving math problems with real consequences for encryption.** In a joint statement dated December 2, the Office of the National Cyber Director, the NSA and CISA say the latest frontier models "have demonstrated the capability to solve some of the most complex and previously unsolved problems in the field of mathematics," and that American AI companies "have disclosed discoveries that impact the security of some cryptography currently in use" [1].
