@@ -23,6 +23,8 @@ description: OpenAI and Anthropic confirmed publicly that their unreleased AI mo
 
 **Nobody involved has confirmed or denied the Axios report.** Not the NSA, not the labs, not the administration. The New York Times had reported on December 3 that the NSA asked OpenAI and Anthropic to pause their cryptography research, and that report was also never confirmed by either side [2].
 
+Update, December 7: Reuters reported December 6, citing two people familiar with the matter, that Google, OpenAI and Anthropic have paused AI cryptography work at the NSA's request. Google effectively stopped in November, Anthropic on hold since October, and the NSA has shared draft rules with the labs. The New York Times had already reported the OpenAI and Anthropic pauses were at the NSA's behest. Still, no one involved has commented on the record, so the pause remains reported, not confirmed, and the rating stays at 8. [4]
+
 ## Why it matters
 
 The joint statement takes the encryption story out of the realm of government warnings and speculation about what AI might eventually do. The companies responsible have now said, in their own words, that their models found the weaknesses and that they are changing their security practices because of it. That is a confirmed capability with cybersecurity consequences, discovered twice, independently, in the same season.
@@ -77,3 +79,4 @@ Bunker status: the shovel stays in the garage. The locks are getting changed whi
 1. Anthropic and OpenAI, "Joint statement from Anthropic and OpenAI on recent advances in cryptography," December 5, 2026 (primary source). https://www.anthropic.com/news/joint-statement-cryptography
 2. Axios, "The NSA's secret scramble to slow down AI," December 6, 2026, as summarized by Crypto Briefing. https://cryptobriefing.com/ai-labs-pause-cryptography-work-nsa/
 3. Reuters, December 6, 2026, on the NSA weighing security clearances for AI cryptography researchers.
+4. Reuters, "US NSA weighing restrictions on AI-powered cryptography work," December 6, 2026. https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/
