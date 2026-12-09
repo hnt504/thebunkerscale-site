@@ -25,6 +25,8 @@ description: OpenAI and Anthropic confirmed publicly that their unreleased AI mo
 
 Update, December 7: Reuters reported December 6, citing two people familiar with the matter, that Google, OpenAI and Anthropic have paused AI cryptography work at the NSA's request. Google effectively stopped in November, Anthropic on hold since October, and the NSA has shared draft rules with the labs. The New York Times had already reported the OpenAI and Anthropic pauses were at the NSA's behest. Still, no one involved has commented on the record, so the pause remains reported, not confirmed, and the rating stays at 8. [4]
 
+Update, December 9: Anthropic has now formally restricted this work. Its updated Usage Policy prohibits using Claude to develop new or improved methods to break widely used cryptography, with safeguards live and no exception for vetted researchers. [That development has its own post](/posts/anthropic-bars-claude-cryptography-attacks/). The rating here stays at 8.
+
 ## Why it matters
 
 The joint statement takes the encryption story out of the realm of government warnings and speculation about what AI might eventually do. The companies responsible have now said, in their own words, that their models found the weaknesses and that they are changing their security practices because of it. That is a confirmed capability with cybersecurity consequences, discovered twice, independently, in the same season.
