@@ -1,9 +1,82 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <?xml-stylesheet type="text/css" href="/rss.css"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
-<channel><title>The Bunker Scale</title><link>https://thebunkerscale.com/</link><description>A plain-English AI safety publication that rates AI developments on a 0 to 10 scale, from Background Noise to Get in the Bunker. What changed. Why it matters. What you can probably ignore.</description><language>en-us</language><lastBuildDate>Wed, 09 Dec 2026 13:00:00 +0000</lastBuildDate>
+<channel><title>The Bunker Scale</title><link>https://thebunkerscale.com/</link><description>A plain-English AI safety publication that rates AI developments on a 0 to 10 scale, from Background Noise to Get in the Bunker. What changed. Why it matters. What you can probably ignore.</description><language>en-us</language><lastBuildDate>Thu, 10 Dec 2026 13:00:00 +0000</lastBuildDate>
 <atom:link href="https://thebunkerscale.com/feed.xml" rel="self" type="application/rss+xml"/><image><url>https://thebunkerscale.com/assets/icon-512.png</url><title>The Bunker Scale</title><link>https://thebunkerscale.com/</link></image>
-<item><title>Anthropic Banned Using Claude to Break Encryption. The Ban Covers the Vetted Researchers Too.</title><link>https://thebunkerscale.com/posts/anthropic-bars-claude-cryptography-attacks/</link><guid isPermaLink="true">https://thebunkerscale.com/posts/anthropic-bars-claude-cryptography-attacks/</guid><pubDate>Wed, 09 Dec 2026 13:00:00 +0000</pubDate><description>Three days after confirming its models found weaknesses in widely used cryptography, Anthropic updated Claude&#x27;s usage policy to prohibit using it to develop new ways to break that cryptography. The safeguards are already live, and there is no exception for vetted security researchers.</description><content:encoded><![CDATA[<p><em>Rating as of December 9, 2026: 7/10 · Pay Attention</em></p>
+<item><title>An Official Says AI Attacks Hit Unemployment Systems in at Least 17 States. At Least Seven Took Their Websites Offline.</title><link>https://thebunkerscale.com/posts/ai-attacks-state-unemployment-systems/</link><guid isPermaLink="true">https://thebunkerscale.com/posts/ai-attacks-state-unemployment-systems/</guid><pubDate>Thu, 10 Dec 2026 13:00:00 +0000</pubDate><description>An official in an affected state told the Associated Press that artificial intelligence attacks have hit the unemployment insurance systems of at least 17 U.S. states since December 4, and that at least seven took their claimant websites offline. The attackers appear to be filing claims in dead people&#x27;s names and changing claimants&#x27; bank details. No state has said on the record that AI was involved, and no losses have been confirmed.</description><content:encoded><![CDATA[<p><em>Rating as of December 10, 2026: 7/10 · Pay Attention</em></p>
+<p><em>Most of the AI-linked attacks I've rated were after data. The ones described here look like they're after the money people live on between jobs, in the weeks before the holidays.</em></p>
+<h2>What changed</h2>
+<p>The Associated Press reported late on December 9 that "artificial intelligence attacks" have hit the unemployment insurance systems of at least 17 states over six days, "causing at least seven to take their portals offline" [1]. The source is one official in an affected state "who was not authorized to speak publicly about the situation" [1]. The attacks began on Friday, December 4 [1][2].</p>
+<p>What the official described [1][2]:</p>
+<ul>
+<li><strong>Spikes in claims from dead people.</strong> "Spikes in unemployment insurance claims from deceased people," meaning new claims filed in the names of people who have died.</li>
+<li><strong>Changed contact and bank details.</strong> "An unusual number of changes to claimants' email and banking information," which is how you would try to redirect someone's benefit payments to yourself.</li>
+<li><strong>Different tactics in different places.</strong> "The actions varied by state."</li>
+</ul>
+<p>At one point on the evening of December 9, the AP found unemployment websites offline in at least nine states: Kansas, Maryland, Missouri, New Jersey, Pennsylvania, South Carolina, South Dakota, Texas and Wisconsin. The AP itself says "it's not clear that all of them were related to attacks" [1]. CBS News's list of states that were down or had posted notices that evening has eight of those, without Missouri [2].</p>
+<p>What the states themselves have said on the record:</p>
+<ul>
+<li><strong>Wisconsin:</strong> a spokesperson for Governor Tony Evers said the state "temporarily took the state's unemployment insurance portal offline to protect claimants' information while addressing security concerns raised by reports of bad actors attempting to infiltrate states' unemployment insurance system programs." She said claims continued to be processed in the meantime [1].</li>
+<li><strong>Maryland:</strong> Governor Wes Moore posted that "multiple states across the country, including Maryland, are currently managing outages in their unemployment insurance systems. We're taking every precaution to keep our system secure" [2].</li>
+<li><strong>Kansas</strong> described a "technical incident" on its website, and Wisconsin's workforce department said its site was "currently down due to maintenance" [2].</li>
+</ul>
+<p>At the federal level, the U.S. Labor Department was told about the attacks in a meeting with states on December 9, and did not immediately answer the AP's questions [1]. Forbes reports that the Washington Post, which reported the attacks first, said the Labor Department has opened a criminal investigation [3]. The department hasn't said so on the record in anything I could open. As of Forbes's report on the morning of December 10, the portals it listed were still offline [3].</p>
+<p>What we <strong>don't</strong> know:</p>
+<ul>
+<li><strong>Whether AI was really involved, and how.</strong> The "AI attacks" description comes from the one anonymous official [1][2]. No state, federal agency or security firm has said on the record what AI was used for or how they know. CBS calls them "suspected" AI attacks [2].</li>
+<li><strong>Whether any money was stolen.</strong> No state has reported a loss, and none of the reports I read confirms that any payments went to the wrong place [1][2][3].</li>
+<li><strong>Whether personal data was taken.</strong> Wisconsin and Maryland say they went offline to protect claimants' information. Neither says information was taken [1][2].</li>
+<li><strong>Who is behind it.</strong> CBS reports it "remained unclear" who is behind the attacks or whether they are coordinated [2].</li>
+<li><strong>The full list.</strong> The 17 states have not been named [1].</li>
+</ul>
+<h2>Why it matters</h2>
+<p>Unemployment insurance is the money people get when they lose a job. For a lot of households it is the difference between paying rent and not. When a state takes its portal offline, people can't file new claims or manage existing ones online until it comes back, and some states posted notices telling claimants to call instead [1].</p>
+<p>The fraud pattern described here isn't new. Unemployment systems were flooded with fake claims during the pandemic, mostly by people using stolen identities by hand. What the official is describing is that pattern apparently run with AI, across at least 17 states at once, in under a week [1]. If that holds up, it's exactly what this site has been watching for: AI tools moving from breaking into systems to taking money out of public programs that ordinary people rely on.</p>
+<p>It also fits the warnings of the past two weeks. Forbes notes the FBI said on December 5 that attackers have been using AI to run automated campaigns against organizations "across multiple critical infrastructure sectors, including government and law enforcement" [3]. A LexisNexis Risk Solutions executive who works with government agencies told the AP this is "a situation for the first time that's generally public where infrastructure is being attacked," and that agencies should block AI agents for now [1]. He sells fraud prevention to governments, so his alarm is informed but not neutral.</p>
+<p><strong>If you are on unemployment or filing a claim:</strong> check your state agency's own website (typed in yourself, not from a link in a text or email) for notices, and use the phone line if the portal is down. If you get a message saying your email or bank details were changed and you didn't change them, call your state agency right away.</p>
+<h2>What you can probably ignore</h2>
+<p><strong>"AI just robbed unemployment benefits from millions of Americans."</strong> No state has reported a single stolen payment. What has been described is fake claims and suspicious changes to accounts, and states took their sites down to stop them [1][2].</p>
+<p><strong>"The government's systems have all been taken over by AI."</strong> At least seven of 17 states took their own portals offline in response [1]. That is a defensive step, not proof the systems were taken over. Wisconsin says claims kept being processed [1].</p>
+<p><strong>"This is a coordinated attack by a foreign government."</strong> Nobody has said who is behind it, or whether it's one group or several [2]. Some reports speculating about attackers overseas are relaying one vendor's guess, not an official finding [1].</p>
+<h2>Why it earned this rating</h2>
+<p>On the side of a higher number:</p>
+<ul>
+<li>At least 17 states hit and at least seven portals taken offline in under a week, according to the AP's source [1]. Two governors' offices have publicly acknowledged their outages [1][2].</li>
+<li>The target is an essential public benefit, and the described goal is redirecting payments, not just reading data [1].</li>
+<li>The Labor Department was briefed, and the Washington Post reports a criminal investigation is open [1][3].</li>
+<li>It fits a run of AI-linked attacks on governments this autumn, now reaching state programs that ordinary people depend on directly.</li>
+</ul>
+<p>On the side of a lower number:</p>
+<ul>
+<li>The AI part rests on one anonymous official [1]. No one has said on the record what the AI did, or how they know AI was used.</li>
+<li>No stolen money or data has been confirmed [1][2].</li>
+<li>The AP says not every outage it found is clearly tied to the attacks [1].</li>
+<li>Benefit fraud with stolen identities is an old problem. Without details, it's hard to say how much AI changed besides speed and scale.</li>
+</ul>
+<p>I put this at <strong>7</strong>, level with <a href="https://thebunkerscale.com/posts/switzerland-ai-agents-five-cyberattacks/">Switzerland's confirmed AI agent attacks</a> and a notch below <a href="https://thebunkerscale.com/posts/canada-britain-us-ai-enabled-attacks-on-government/">the attacks on Canada, Britain and the U.S. governments</a> at 8. The scale here is bigger than any of those, and Britain's benefits outage was a close match. But in that story, a prime minister and two national governments said on the record that AI-enabled tools were used. Here, that claim comes from one person who couldn't be named. If you'd rate it 8 because the target is people's rent money and the number of states is large, I understand, and a single on-the-record confirmation would get me there.</p>
+<h2>What I'm watching next</h2>
+<ul>
+<li><strong>An on-the-record AI confirmation.</strong> From the Labor Department, CISA, the FBI or any state, ideally with what the AI actually did.</li>
+<li><strong>Losses.</strong> Whether any payments were redirected or fake claims paid, and how much.</li>
+<li><strong>The list of 17.</strong> Which states, and whether the number grows.</li>
+<li><strong>The criminal investigation.</strong> Any official word from the Labor Department or its inspector general.</li>
+<li><strong>How long portals stay down.</strong> Every day offline is a day people can't file online, and this is landing right before the holidays.</li>
+<li><strong>State revenue departments.</strong> The LexisNexis executive warned they could be next [1]. Tax refund fraud attempts would be the next thing to look for.</li>
+</ul>
+<blockquote class="bunker-check">
+<p><strong>Bunker Check</strong></p>
+<p><strong>Current rating:</strong> 7/10 · Pay Attention</p>
+<p><strong>Direction:</strong> Rising</p>
+<p><strong>Could move higher if:</strong> a federal agency or state confirms on the record that AI was used, money is confirmed stolen, or benefit payments to real claimants are disrupted for a long stretch.</p>
+<p><strong>Could move lower if:</strong> the AI link turns out to be thin, the attacks turn out to be ordinary identity fraud that was mostly caught, or the portals come back quickly with no losses.</p>
+</blockquote>
+<p>Bunker status: the shovel stays in the garage. If you're waiting on an unemployment check, call your state's line, keep an eye on your bank details, and keep a few canned goods on the shelf for the week the website is down.</p>
+<h2>Sources</h2>
+<ol>
+<li>Geoff Mulvihill, Associated Press, "AI attacks hit at least 17 states' unemployment systems and 7 take portals offline, AP source says," December 9 to 10, 2026, via SecurityWeek, ABC7 and CP24 (primary source). <a href="https://www.securityweek.com/ai-attacks-hit-at-least-17-states-unemployment-systems-and-7-take-portals-offline-ap-source-says/" rel="noopener">https://www.securityweek.com/ai-attacks-hit-at-least-17-states-unemployment-systems-and-7-take-portals-offline-ap-source-says/</a> and <a href="https://abc7ny.com/post/ai-attacks-hit-least-17-states-unemployment-systems-7-take-portals-offline-ap-source-says/20140234/" rel="noopener">https://abc7ny.com/post/ai-attacks-hit-least-17-states-unemployment-systems-7-take-portals-offline-ap-source-says/20140234/</a> and <a href="https://www.cp24.com/news/world/2026/12/10/cyberattacks-hit-at-least-17-states-unemployment-systems-prompting-7-to-take-portals-offline-ap-source-says/" rel="noopener">https://www.cp24.com/news/world/2026/12/10/cyberattacks-hit-at-least-17-states-unemployment-systems-prompting-7-to-take-portals-offline-ap-source-says/</a></li>
+<li>CBS News and the Associated Press, "Suspected AI cyberattacks hit multiple state unemployment websites," December 10, 2026. <a href="https://www.cbsnews.com/news/outages-hit-multiple-state-unemployment-websites/" rel="noopener">https://www.cbsnews.com/news/outages-hit-multiple-state-unemployment-websites/</a></li>
+<li>Siladitya Ray, Forbes, "Unemployment Insurance Websites Go Offline Across Multiple U.S. States After Reported Cyberattacks," December 10, 2026. <a href="https://www.forbes.com/sites/siladityaray/2026/12/10/cyberattacks-target-unemployment-systems-in-at-least-17-states-forcing-several-offline/" rel="noopener">https://www.forbes.com/sites/siladityaray/2026/12/10/cyberattacks-target-unemployment-systems-in-at-least-17-states-forcing-several-offline/</a></li>
+</ol>]]></content:encoded></item><item><title>Anthropic Banned Using Claude to Break Encryption. The Ban Covers the Vetted Researchers Too.</title><link>https://thebunkerscale.com/posts/anthropic-bars-claude-cryptography-attacks/</link><guid isPermaLink="true">https://thebunkerscale.com/posts/anthropic-bars-claude-cryptography-attacks/</guid><pubDate>Wed, 09 Dec 2026 13:00:00 +0000</pubDate><description>Three days after confirming its models found weaknesses in widely used cryptography, Anthropic updated Claude&#x27;s usage policy to prohibit using it to develop new ways to break that cryptography. The safeguards are already live, and there is no exception for vetted security researchers.</description><content:encoded><![CDATA[<p><em>Rating as of December 9, 2026: 7/10 · Pay Attention</em></p>
 <p><em>On Saturday the labs said their models had found weaknesses in the math that protects the internet. On Tuesday Anthropic made it against the rules to use Claude to look for more. That is a protective move. It is also a measure of how seriously the lab takes what its own models can do.</em></p>
 <h2>What changed</h2>
 <p>On December 8, Anthropic updated Claude's Usage Policy and expanded its cyber safeguards, in its words, "to address the accelerating mathematical capabilities of advanced models" [1]. The new rule is specific: the policy now prohibits using Claude "to develop novel or improved methods to break widely used cryptography, or to solve the mathematical problems its security relies on" [1].</p>
