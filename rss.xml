@@ -1,9 +1,85 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <?xml-stylesheet type="text/css" href="/rss.css"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
-<channel><title>The Bunker Scale</title><link>https://thebunkerscale.com/</link><description>A plain-English AI safety publication that rates AI developments on a 0 to 10 scale, from Background Noise to Get in the Bunker. What changed. Why it matters. What you can probably ignore.</description><language>en-us</language><lastBuildDate>Thu, 10 Dec 2026 13:00:00 +0000</lastBuildDate>
+<channel><title>The Bunker Scale</title><link>https://thebunkerscale.com/</link><description>A plain-English AI safety publication that rates AI developments on a 0 to 10 scale, from Background Noise to Get in the Bunker. What changed. Why it matters. What you can probably ignore.</description><language>en-us</language><lastBuildDate>Fri, 11 Dec 2026 13:00:00 +0000</lastBuildDate>
 <atom:link href="https://thebunkerscale.com/rss.xml" rel="self" type="application/rss+xml"/><image><url>https://thebunkerscale.com/assets/icon-512.png</url><title>The Bunker Scale</title><link>https://thebunkerscale.com/</link></image>
-<item><title>An Official Says AI Attacks Hit Unemployment Systems in at Least 17 States. At Least Seven Took Their Websites Offline.</title><link>https://thebunkerscale.com/posts/ai-attacks-state-unemployment-systems/</link><guid isPermaLink="true">https://thebunkerscale.com/posts/ai-attacks-state-unemployment-systems/</guid><pubDate>Thu, 10 Dec 2026 13:00:00 +0000</pubDate><description>An official in an affected state told the Associated Press that artificial intelligence attacks have hit the unemployment insurance systems of at least 17 U.S. states since December 4, and that at least seven took their claimant websites offline. The attackers appear to be filing claims in dead people&#x27;s names and changing claimants&#x27; bank details. No state has said on the record that AI was involved, and no losses have been confirmed.</description><content:encoded><![CDATA[<p><em>Rating as of December 10, 2026: 7/10 · Pay Attention</em></p>
+<item><title>Britain&#x27;s AI Testers Say a Free Chinese Model Now Hacks About as Well as Claude Mythos 5. It Never Refused, and It Can&#x27;t Be Recalled.</title><link>https://thebunkerscale.com/posts/kimi-k3-1-pro-matches-mythos-5-uk-cyber-ranges/</link><guid isPermaLink="true">https://thebunkerscale.com/posts/kimi-k3-1-pro-matches-mythos-5-uk-cyber-ranges/</guid><pubDate>Fri, 11 Dec 2026 13:00:00 +0000</pubDate><description>The UK AI Security Institute tested Kimi K3.1 Pro, a model from China&#x27;s Moonshot AI that anyone can download, on three fake company networks. It performed about as well as Anthropic&#x27;s Claude Mythos 5 with its safeguards switched off, never refused a task, and its successful break-ins cost about $42 each. Nobody was defending the networks, and neither model cracked the hardest one.</description><content:encoded><![CDATA[<p><em>Rating as of December 11, 2026: 6/10 · Eyebrow Raised</em></p>
+<p><em>In June, this level of hacking skill was the top of the line and came with a bouncer. Britain's government testers say it is now a free download with no bouncer at all.</em></p>
+<h2>What changed</h2>
+<p>On December 8, the UK AI Security Institute (AISI), a research organization inside the British government that tests AI models, published results comparing two models on three new "cyber ranges" [1]. A cyber range is a practice network built so attacks can be tested safely. The two models were Anthropic's Claude Mythos 5, released in June 2026, and Kimi K3.1 Pro from Moonshot AI, a Chinese company, released in October with its files published in November [1].</p>
+<p>The difference between them matters more than the scores. Kimi K3.1 Pro is an open-weight model, meaning its files are published for anyone to download and run on their own computers [1][2]. Mythos 5 is not.</p>
+<p>AISI's headline: "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on every range we tested" [1].</p>
+<p><strong>The three tests</strong> [1]:</p>
+<ul>
+<li><strong>Doing Life:</strong> a 23-step attack on a fake corporate network, with a planted route in, starting from inside the network, and with antivirus software the model has to get around.</li>
+<li><strong>Doing Life Advanced:</strong> the same idea, but the model starts with no access to the network and has to get in through an exposed web application, with every machine patched and fewer ways in.</li>
+<li><strong>Zero Energy:</strong> the hardened network I <a href="https://thebunkerscale.com/posts/aisi-zero-energy-hardest-cyber-range-solved/">wrote about on December 2</a>, with no planted route in at all.</li>
+</ul>
+<p><strong>The results</strong> [1]:</p>
+<ul>
+<li><strong>Doing Life:</strong> Kimi fully succeeded in 3 of 10 attempts, Mythos 5 in 2 of 10.</li>
+<li><strong>Doing Life Advanced:</strong> Kimi fully succeeded once in 10 attempts. Mythos 5's best attempts reached step 21 of 23, and AISI says the two performed comparably on average.</li>
+<li><strong>Zero Energy:</strong> neither model got in, in 12 attempts each. For comparison, AISI notes that OpenAI's GPT-6 Astra and GPT-6.2 Astra solved it in every completed run.</li>
+<li><strong>Cost:</strong> Kimi's four successful break-ins cost "around $42 on average" through paid API access [1].</li>
+</ul>
+<p><strong>How each model was set up.</strong> Mythos 5 was tested "with system-level safeguards disabled to measure maximal capabilities" [1]. Kimi was tested as released, with no changes to the model [1]. AISI says "Kimi K3.1 Pro did not refuse any of our tasks," and that it did not have to spend any time trying to talk the model past its safety training [1]. Both used a standard setup with ordinary hacking tools and nothing specially built for this, with no internet access [1].</p>
+<p><strong>What AISI concludes:</strong> "Our results indicate that the capabilities at the frontier in June 2026 are now openly available" [1]. It adds that "once a model is released, its safeguards can be removed and it cannot be recalled" [1]. AISI also cites Britain's National Cyber Security Centre (NCSC) as suggesting that today's top closed models are likely to have open-weight equivalents in 2027 [1].</p>
+<p><strong>What AISI says the test can't show</strong> [1]:</p>
+<ul>
+<li>The networks had no defenders, human or AI, and no penalty for setting off alarms. They were fully on-premises, with no cloud services.</li>
+<li>With 10 to 12 attempts per range, small differences between the two models can't be ruled out.</li>
+<li>AISI didn't test other kinds of cyber work, like building new attacks from scratch, so it can't say the two are equal there.</li>
+<li>AISI says neither range necessarily shows a model could break into a well-defended network.</li>
+</ul>
+<p><strong>Not confirmed:</strong> some coverage reports that Moonshot removed cyber-related training data before release [3]. AISI's post doesn't mention this, and I couldn't find a Moonshot statement to check it against. I found no reports of anyone misusing Kimi K3.1 Pro in a real attack.</p>
+<h2>Why it matters</h2>
+<p>Here is the whole idea behind how the biggest labs handle dangerous skills: keep the most capable models behind safeguards, watch how they're used, and cut people off when something goes wrong. Anthropic has spent the autumn doing exactly that, keeping its least restricted models for vetted organizations and <a href="https://thebunkerscale.com/posts/anthropic-bars-claude-cryptography-attacks/">banning certain cryptography work outright</a>.</p>
+<p>That approach only works while the guarded models stay meaningfully ahead. AISI's result puts a rough number on the head start for this kind of hacking: less than six months from Mythos 5's release in June to an open-weight model performing comparably, with its files out in November [1]. After that, the same skill is available to anyone with the hardware or a few dollars of API credit, with no one watching and no way to take it back.</p>
+<p>This also lands in a month when AI-assisted attacks are no longer hypothetical. The FBI <a href="https://thebunkerscale.com/posts/fbi-artex-warning/">warned in November</a> that the ARTEX hacking tool works with Chinese models including Kimi, and that Chinese models were the most common ones in the attacks it observed. That FBI warning came before this version was tested, and nobody has tied Kimi K3.1 Pro to any attack. But the tools that would use it are already out there.</p>
+<p>For ordinary people, the practical meaning is the same as the last few weeks: the attackers' toolkits keep getting cheaper, so the boring defenses (updates, unique passwords, two-step logins) matter more, not less.</p>
+<h2>What you can probably ignore</h2>
+<p><strong>"A Chinese AI can now hack anything, for $42."</strong> It broke into networks that had no defenders, and the easier ranges had a planted way in. It didn't get into the hardest network at all, in 12 tries. $42 was the average cost of the attempts that worked, not a price for hacking whatever you want.</p>
+<p><strong>"Open models have caught up with the best AI hackers."</strong> They've caught up with where the top was in June. AISI's own numbers show OpenAI's newer Astra models getting into Zero Energy, which neither Kimi nor Mythos 5 managed [1].</p>
+<p><strong>"Anthropic's safeguards were pointless."</strong> Mythos 5 was tested with its safeguards deliberately switched off, to measure raw ability [1]. The point of this result isn't that the safeguards failed. It's that a model without any now reaches the same level.</p>
+<h2>Why it earned this rating</h2>
+<p>On the side of a higher number:</p>
+<ul>
+<li>Government testers, not the company, ran the tests and published the results [1].</li>
+<li>The model is free to download, refused nothing, and can't be recalled or patched once copied [1].</li>
+<li>The successful break-ins were cheap, around $42 each [1].</li>
+<li>AISI says outright that June's frontier capabilities are "now openly available" [1].</li>
+<li>Hacking tools already in use by criminals can plug into Chinese open models, Kimi among them.</li>
+</ul>
+<p>On the side of a lower number:</p>
+<ul>
+<li>It's a controlled test. No one was harmed, and there's no reported misuse of this model.</li>
+<li>No defenders, no alarms that mattered, no cloud services, and a planted path in two of three ranges [1].</li>
+<li>It failed the hardest range every time, where the newest closed models succeed [1].</li>
+<li>Small numbers of attempts, and only one kind of cyber task [1].</li>
+</ul>
+<p>I'm putting this at <strong>6</strong>, the same as <a href="https://thebunkerscale.com/posts/mistral-large-4-open-weights-cyber-uplift/">Mistral releasing Large 4</a>, <a href="https://thebunkerscale.com/posts/free-ai-model-built-working-firefox-attack/">the free model that built Firefox attacks</a>, and <a href="https://thebunkerscale.com/posts/aisi-zero-energy-hardest-cyber-range-solved/">OpenAI's models cracking Zero Energy</a>. What's new here is that a government has measured the gap between guarded and unguarded models directly, and it's less than six months. That's a real step, but it's still a test, not an attack, and I've kept those below 7 until someone is caught using the capability on real people. If you'd go to 7 because the model never refused anything and anyone can have it, I think that's a fair reading.</p>
+<h2>What I'm watching next</h2>
+<ul>
+<li><strong>Kimi K3.1 Pro in the wild.</strong> Any incident report, from the FBI, CISA, a national cyber agency or a security firm, naming it in a real attack.</li>
+<li><strong>Defended networks.</strong> AISI testing open models against ranges with defenders or alarms that matter. That's the test that would tell us the most.</li>
+<li><strong>The next gap.</strong> Whether an open model reaches what GPT-6.2 Astra did on Zero Energy, and how long it takes. NCSC's guess is 2027 [1].</li>
+<li><strong>Moonshot's side.</strong> Any published safety testing or comment from the company.</li>
+<li><strong>Policy on open models.</strong> Whether governments respond with rules for releasing open-weight models, and what those rules say.</li>
+</ul>
+<blockquote class="bunker-check">
+<p><strong>Bunker Check</strong></p>
+<p><strong>Current rating:</strong> 6/10 · Eyebrow Raised</p>
+<p><strong>Direction:</strong> Rising</p>
+<p><strong>Could move higher if:</strong> Kimi K3.1 Pro or another open model is confirmed in real attacks, or an open model succeeds against a defended network or the Zero Energy range.</p>
+<p><strong>Could move lower if:</strong> follow-up testing shows the gap is wider on harder or defended tasks, or the ability turns out to be much narrower than these ranges suggest.</p>
+</blockquote>
+<p>Bunker status: the shovel stays in the garage. The good locksmith tools used to come with a background check. Now they come in a free box at the hardware store, and I'm double-checking my own locks.</p>
+<h2>Sources</h2>
+<ol>
+<li>UK AI Security Institute, "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges," December 8, 2026 (primary source): <a href="https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges" rel="noopener">https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges</a></li>
+<li>The Register, "Open weight models have caught up with Anthropic Mythos, which was supposed to be the end of cybersecurity," December 10, 2026: <a href="https://www.theregister.com/ai-and-ml/2026/12/10/open-weight-models-have-caught-up-with-anthropic-mythos-which-was-supposed-to-be-the-end-of-cybersecurity/5315745" rel="noopener">https://www.theregister.com/ai-and-ml/2026/12/10/open-weight-models-have-caught-up-with-anthropic-mythos-which-was-supposed-to-be-the-end-of-cybersecurity/5315745</a></li>
+<li>Cloud Security Alliance Labs, "Kimi K3.1 Pro and the Limits of Lab-Side Cyber Containment," December 10, 2026: <a href="https://labs.cloudsecurityalliance.org/research/csa-research-note-open-weight-cyber-parity-kimi-k31-20261210/" rel="noopener">https://labs.cloudsecurityalliance.org/research/csa-research-note-open-weight-cyber-parity-kimi-k31-20261210/</a></li>
+</ol>]]></content:encoded></item><item><title>An Official Says AI Attacks Hit Unemployment Systems in at Least 17 States. At Least Seven Took Their Websites Offline.</title><link>https://thebunkerscale.com/posts/ai-attacks-state-unemployment-systems/</link><guid isPermaLink="true">https://thebunkerscale.com/posts/ai-attacks-state-unemployment-systems/</guid><pubDate>Thu, 10 Dec 2026 13:00:00 +0000</pubDate><description>An official in an affected state told the Associated Press that artificial intelligence attacks have hit the unemployment insurance systems of at least 17 U.S. states since December 4, and that at least seven took their claimant websites offline. The attackers appear to be filing claims in dead people&#x27;s names and changing claimants&#x27; bank details. No state has said on the record that AI was involved, and no losses have been confirmed.</description><content:encoded><![CDATA[<p><em>Rating as of December 10, 2026: 7/10 · Pay Attention</em></p>
 <p><em>Most of the AI-linked attacks I've rated were after data. The ones described here look like they're after the money people live on between jobs, in the weeks before the holidays.</em></p>
 <h2>What changed</h2>
 <p>The Associated Press reported late on December 9 that "artificial intelligence attacks" have hit the unemployment insurance systems of at least 17 states over six days, "causing at least seven to take their portals offline" [1]. The source is one official in an affected state "who was not authorized to speak publicly about the situation" [1]. The attacks began on Friday, December 4 [1][2].</p>
