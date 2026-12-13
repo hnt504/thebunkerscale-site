@@ -4,12 +4,12 @@ date: 2026-12-13
 rating: 5
 slug: california-ai-shutdown-bills-and-newsom-order
 type: Safety Watch
-description: California lawmakers introduced bills that would put state evaluators inside the biggest AI labs, cut incident reporting to 24 hours, let the state suspend a model's training or release, and let it slow down AI building AI. Two days later Governor Newsom ordered state agencies to prepare to enforce them and to retire weak encryption within 72 hours. None of it is law yet.
+description: California lawmakers introduced bills that would put state evaluators inside the biggest AI labs, cut incident reporting to 24 hours, let the state suspend a model's training or release, and let it slow down AI building AI. Four days later Governor Newsom ordered state agencies to prepare to enforce them and gave the state technology department 72 hours to direct agencies to retire weak encryption. None of it is law yet.
 ---
 
 *Rating as of December 13, 2026: 5/10 · Eyebrow Raised*
 
-*Last month California had a plan on paper for stepping in when an AI company won't. Now it has bill numbers, a committee date and a governor telling agencies to be ready on day one. That's real progress, and it's still not a law.*
+*Last month California had a plan on paper for stepping in when an AI company won't. Now it has bill numbers, an earliest possible hearing date and a governor telling agencies to be ready on day one. That's real progress, and it's still not a law.*
 
 ## What changed
 
@@ -26,8 +26,8 @@ In November, a report ordered by Governor Gavin Newsom recommended that Californ
 
 **What SB 27 would do** goes after the question I keep coming back to: AI doing the work of building the next AI.
 
-- Large frontier developers would publish **monthly reports** on how they split their computing power between safety work, research and serving customers, all independently verified, according to StateScoop and Newsweek [3][4]. (One secondary outlet reported every 90 days instead. I went with the two that agree.)
-- The Office of Emergency Services could **limit the computing power** used for frontier AI research, **"delay or limit the internal deployment of models used to automate AI research,"** and require a minimum share of resources for safety work [4]. StateScoop reports that any intervention would require formal findings and ongoing review [3].
+- Very large frontier developers would publish **monthly reports** on how they split their computing power between safety work, research and serving customers, starting by May 2027. Independent verification of those reports would phase in later, beginning October 2028 [8].
+- The bill would cap the share of computing power very large developers can spend on certain research and development from April 2027, with the Office of Emergency Services reviewing that limit every three months starting July 2027 and able to tighten it by regulation [8]. Newsweek reports the office could also **"delay or limit the internal deployment of models used to automate AI research"** and require a minimum share of resources for safety work [4]. StateScoop reports that any intervention would require formal findings and ongoing review [3].
 - Becker said: "We will not win the AI race if we create a system we can neither understand nor control" [3].
 
 Newsweek also lists smaller bills, including SB 11, which would pause AI improving itself, and others on independent verification [4].
@@ -36,13 +36,13 @@ Newsweek also lists smaller bills, including SB 11, which would pause AI improvi
 
 - The Government Operations Agency is to draft metrics on "automated AI research and development" that "shall be selected to inform deliberations to cap the development and use of RSI" (recursive self-improvement, meaning AI improving AI) [1].
 - The Office of Emergency Services, with help requested from the state Department of Justice, is to prepare guidance on risk containment plans for large frontier developers, "designed to facilitate orderly shutdowns in case of emergency" [1].
-- The one item with a deadline: "Within 72 hours of this order," the California Department of Technology must direct state entities to "retire known and suspected weak encryption protocols and algorithms" and replace them with methods "robust to AI and quantum computer enabled attacks" [1]. The order says "recent major threats to encryption algorithms from frontier AI models have led to significant financial market volatility" [1].
+- The one item with a deadline: "Within 72 hours of this order," the California Department of Technology must issue a directive telling state entities to "retire known and suspected weak encryption protocols and algorithms" and replace them with methods "robust to AI and quantum computer enabled attacks" [1]. The 72 hours is for issuing the instructions, not for finishing the replacement. The order says "recent major threats to encryption algorithms from frontier AI models have led to significant financial market volatility" [1].
 
 The order says plainly that it doesn't "create any rights or benefits... enforceable at law or in equity" [1]. In other words, it binds state agencies, not AI companies. "AI is moving fast, and so are the dangers that come with it," Newsom said in a statement quoted by the Sacramento Bee [6].
 
 **Who's saying what.** Anthropic's CEO, Dario Amodei, said it's "too early for us to take a position on them," while saying he supports ideas including embedded evaluators, waiting periods and government power to block releases, and raising concerns about "perverse incentives," Newsweek reports [4]. I didn't find responses from OpenAI, Google or Meta. Governor-elect Xavier Becerra, who takes office January 4, wrote in November that his administration would work with lawmakers to put "real shutdown authority into law" [6][7]. Newsweek notes that a federal discussion draft would block state rules on AI development for three years, which could collide with these bills, though it hasn't been formally introduced [4].
 
-**What I couldn't check.** I read the governor's order itself, but his press release wouldn't load, and I couldn't open the official bill text. The bill details above come from StateScoop, Newsweek and Fox40, and I've only included what at least one of them reports directly [3][4][5]. Penalty amounts aren't in anything I read.
+**What I couldn't check.** I read the governor's order itself and the SB 27 bill text summary, but his press release wouldn't load and I couldn't open AB 1's full text. The AB 1 details above come from StateScoop, Newsweek and Fox40, and I've only included what at least one of them reports directly [3][4][5]. Penalty amounts aren't in anything I read.
 
 ## Why it matters
 
@@ -64,7 +64,7 @@ The encryption order is smaller but immediate. It's a state government treating 
 
 On the side of a higher number:
 
-- These are real bills with numbers, named authors, the attorney general's support and a possible committee date of January 7 [2][4][5].
+- These are real bills with numbers, named authors, the attorney general's support and an earliest possible committee hearing of January 7 [2][4][5].
 - They go further than the November report on incident reporting and add direct levers on AI automating AI research [3][4][5].
 - The governor's order has one concrete, short-deadline action, and the incoming governor says he wants shutdown authority in law [1][7].
 
@@ -79,10 +79,10 @@ The [September order](/posts/california-ai-kill-switch-executive-order/) and the
 
 ## What I'm watching next
 
-- **January 7 and after.** Whether AB 1 and SB 27 get committee hearings, and whether the 24-hour clock, the embedded evaluators, the suspension power and the compute limits survive amendments.
+- **January 7 and after.** January 7 is the earliest AB 1 could be heard, not a scheduled hearing. Whether AB 1 and SB 27 get committee hearings, and whether the 24-hour clock, the embedded evaluators, the suspension power and the compute limits survive amendments.
 - **The labs' positions.** Anthropic says it's too early. Whether OpenAI, Google, Meta or industry groups support or oppose the bills.
 - **Becerra's first moves** after he takes office January 4.
-- **The 72-hour encryption order.** Whether the Department of Technology says what it actually retired.
+- **The 72-hour encryption directive.** Whether the Department of Technology issued it on time, and what agencies actually retire under it.
 - **Washington.** Whether a federal preemption bill is formally introduced.
 
 > **Bunker Check**
@@ -106,4 +106,5 @@ Bunker status: the shovel stays in the garage. California has gone from drawing 
 5. FOX40, on California's AI bills and AI research pacing, December 7, 2026. https://fox40.com/california/ai-regulations-rsi-pacing-california-bills/amp/
 6. Sacramento Bee, "Newsom, in final days, orders fast-track of AI guardrails, emergency shutdown protocols," December 11, 2026 (via Yahoo News). https://www.yahoo.com/news/politics/articles/newsom-final-days-orders-fast-183827176.html
 7. IVN, "Could California Pull the Plug on AI? Gavin Newsom Signs New Executive Order," December 11, 2026. https://ivn.us/gavin-newsom-california-ai-shutdown-executive-order/
-8. Office of the Governor of California, press release on Executive Order N-16-26, December 11, 2026 (could not be opened during this check). https://www.gov.ca.gov/2026/12/11/governor-newsom-issues-executive-order-advancing-an-emergency-shutoff-caps-on-rsi-and-stronger-encryption-to-inform-pending-legislation/
+8. California SB 27 (Becker), bill text summary, Digital Democracy. https://calmatters.digitaldemocracy.org/bills/b-400672
+9. Office of the Governor of California, press release on Executive Order N-16-26, December 11, 2026 (could not be opened during this check). https://www.gov.ca.gov/2026/12/11/governor-newsom-issues-executive-order-advancing-an-emergency-shutoff-caps-on-rsi-and-stronger-encryption-to-inform-pending-legislation/
