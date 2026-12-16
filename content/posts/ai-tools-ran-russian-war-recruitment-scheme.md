@@ -27,21 +27,21 @@ What the AI actually did:
 - **ChatGPT made images and translated.** OpenAI says the operators used ChatGPT "to create generic images for the websites" and "to translate messages back and forth," and asked it to help refine prompts for another company's AI to make fake video testimonials [2]. OpenAI says the operation used about ten AI tools in all, including Codex, Claude, Grok, Gemma, Qwen and Cursor [2].
 - **Some requests were refused.** Anthropic says Claude refused several, "including when it was asked to falsify a Zimbabwean bank statement to show proof of funds" [1].
 
-What the companies did: Anthropic banned the accounts it found, then banned new ones the operators created, and says it is "introducing a dedicated policy, detection, and review process for deceptive recruitment activity" [1]. OpenAI says it "banned accounts and set up recidivist detection" (catching banned users who come back) and shared information with security researchers, "relevant authorities and the public" [2]. Meta says it "removed the network" and banned the associated WhatsApp accounts [1].
+What the companies did: Anthropic banned the account it found, then banned new ones the operators created, and says it is "introducing a dedicated policy, detection, and review process for deceptive recruitment activity" [1]. OpenAI says it "banned accounts and set up recidivist detection" (catching banned users who come back) and shared information with security researchers, "relevant authorities and the public" [2]. Meta says it "removed the network" and banned the associated WhatsApp accounts [1][3].
 
 What we **don't** know:
 
 - **What happened to the people who went.** Anthropic's figures come from the operation's own records and are given as "at least" counts [1]. Beyond the one recorded enlistment, Anthropic says only that those who traveled "may have been enlisted" [1].
-- **Whether anyone was paid what they were promised.** Anthropic says it could not verify this [1].
-- **Meta's numbers.** I couldn't open Meta's own report, so everything here about Meta comes from its statement as quoted by Anthropic [1].
+- **Whether recruits got the salaries they were promised.** Anthropic says it couldn't verify that. It also says the financial modeling records it reviewed show the $15,000 bonus "was never intended to be paid in full" [1].
+- **Meta's numbers.** Meta's own report doesn't say how many accounts or Pages it removed [3].
 
 ## Why it matters
 
 Russia recruiting foreigners with false job offers was already being reported before this, and Anthropic's report cites that earlier reporting [1]. What's new is the inside view: three of the biggest AI companies describing, from their own logs, how a scheme that put real people on a path toward a war zone ran on their tools.
 
-The uncomfortable part is how ordinary the AI work was. A customer database, a phone app, payroll spreadsheets, translations, stock images. Almost none of that looks harmful one request at a time, which is exactly why it's hard to catch. Claude refused the obviously fraudulent asks, like faking a bank statement [1], but the boring software got built anyway. That's not an AI doing something on its own. It's a small company getting a lot more done with a lot fewer programmers.
+The uncomfortable part is how ordinary the AI work was. A customer database, a phone app, payroll spreadsheets, translations, generic website images. Almost none of that looks harmful one request at a time, which is exactly why it's hard to catch. Claude refused the obviously fraudulent asks, like faking a bank statement [1], but the boring software got built anyway. Nobody claims the AI acted on its own. A small company got a lot more done with far fewer programmers.
 
-It also matters that the companies worked together. Anthropic, OpenAI and Meta each saw a different slice (the back office, the images and translations, the ads and chats) and published their findings this week [1][2]. That kind of sharing is what lets a burned operator get spotted when it shows up somewhere else.
+It also matters that the companies worked together. Anthropic, OpenAI and Meta each saw a different slice (the back office, the images and translations, the ads and chats) and published their findings this week [1][2]. That kind of sharing is what lets an operator banned on one platform get spotted when it turns up on another.
 
 If you or someone you know is looking at overseas job offers: an offer of large payments for driving or technical work in a country at war, arranged through a visa agency you found in an ad or a group chat, is worth checking with your government's foreign ministry or labor office before anyone gets on a plane.
 
@@ -69,12 +69,12 @@ On the side of a lower number:
 - The confirmed numbers are small, and the operation is now banned across three major platforms [1][2].
 - The figures come from the companies' own investigations. I haven't seen independent confirmation from a government.
 
-I put this at **6**, level with [one person running twelve AI agents against targets including Taiwan's emergency services](/posts/one-person-twelve-ai-agents-taiwan-emergency-services/): people using AI to do much more harm than their numbers would suggest, caught and shut down by a lab. It sits below the [AI-assisted attacks on state unemployment systems](/posts/ai-attacks-state-unemployment-systems/) at 7, where public services went offline for many people. If you'd rate it higher because this is about human lives rather than computers, I understand that, and I went back and forth. What held me at 6 is that AI made the scheme more efficient without changing what kind of scheme it was.
+I put this at **6**, level with [one person running twelve AI agents against targets including Taiwan's emergency services](/posts/one-person-twelve-ai-agents-taiwan-emergency-services/): in both, people used AI to do much more harm than their numbers would suggest, and what's been confirmed is real but limited in scale. It sits below the [AI-assisted attacks on state unemployment systems](/posts/ai-attacks-state-unemployment-systems/) at 7, where public services went offline for many people. If you'd rate it higher because this is about human lives rather than computers, I understand that, and I went back and forth. What held me at 6 is that AI made the scheme more efficient without changing what kind of scheme it was.
 
 ## What I'm watching next
 
-- **The people.** Any word from governments or rights groups on what happened to those who travelled to Russia.
-- **Government action.** Whether Zimbabwe, South Africa, other targeted countries, or sanctions authorities act against Skala Technologies or the front brands.
+- **The people.** Any word from governments or rights groups on what happened to those who traveled to Russia.
+- **Government action.** Whether Zimbabwe and the other targeted countries, countries on the recruits' travel route such as South Africa, or sanctions authorities act against Skala Technologies or the front brands.
 - **Recidivism.** Whether the same operators turn up again under new names, which all three companies say they're watching for [1][2].
 - **The same playbook elsewhere.** Whether other deceptive recruitment or trafficking operations surface using AI as their back office.
 
@@ -88,9 +88,12 @@ I put this at **6**, level with [one person running twelve AI agents against tar
 >
 > **Could move lower if:** the numbers turn out to be inflated by the operators' own records, or the scheme proves to have collapsed quickly after the bans with no further arrivals.
 
-Bunker status: the shovel stays in the garage. This one isn't about AI going rogue. It's about people using it to do something cruel more efficiently, and the companies catching it. If a job offer abroad sounds too good to be true, call the embassy first.
+Bunker status: the shovel stays in the garage. People used AI to do something cruel more efficiently, and the companies caught them. If a job offer abroad sounds too good to be true, call the embassy first.
+
+*Correction, December 16, 2026: I've fixed the title and date of OpenAI's report in the sources, added Meta's own report (it opens now), and corrected a line that listed South Africa as a targeted country. The sources name it only on the recruits' travel route. None of this changes the rating.*
 
 ## Sources
 
 1. Anthropic, "Disrupting the use of Claude in a deceptive recruitment operation for Russia's war in Ukraine," December 15, 2026 (primary source). Includes Meta's statement. https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia
-2. OpenAI, "Disrupting and warning of Russian deceptive war recruitment across the internet," December 2026 (primary source). https://oai.link/disrupting-deceptive-war-recruitment-russia
+2. OpenAI, "How OpenAI disrupted a deceptive Russian war recruitment operation," December 15, 2026 (primary source). https://oai.link/disrupting-deceptive-war-recruitment-russia
+3. Meta, "Reporting a Deceptive Recruitment Network Across Tech Platforms," updated December 15, 2026 (primary source). https://transparency.meta.com/recent-updates/reporting-deceptive-recruitment-network-across-tech-platforms
