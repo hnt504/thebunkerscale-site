@@ -3,7 +3,75 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
 <channel><title>The Bunker Scale</title><link>https://thebunkerscale.com/</link><description>A plain-English AI safety publication that rates AI developments on a 0 to 10 scale, from Background Noise to Get in the Bunker. What changed. Why it matters. What you can probably ignore.</description><language>en-us</language><lastBuildDate>Wed, 16 Dec 2026 13:00:00 +0000</lastBuildDate>
 <atom:link href="https://thebunkerscale.com/feed.xml" rel="self" type="application/rss+xml"/><image><url>https://thebunkerscale.com/assets/icon-512.png</url><title>The Bunker Scale</title><link>https://thebunkerscale.com/</link></image>
-<item><title>Four States Sued the AI Giants and Asked a Court to Say Stop. Nobody Is Asking for Money.</title><link>https://thebunkerscale.com/posts/four-states-sue-ai-giants-independent-oversight/</link><guid isPermaLink="true">https://thebunkerscale.com/posts/four-states-sue-ai-giants-independent-oversight/</guid><pubDate>Wed, 16 Dec 2026 13:00:00 +0000</pubDate><description>The attorneys general of Rhode Island, Kentucky, New Mexico and New Hampshire sued OpenAI, Anthropic, Google, Meta, SpaceX and four Chinese AI companies in federal court, asking for an injunction that would halt high-risk model development until independent monitors verify the systems are reasonably safe. Sixteen experts and whistleblowers filed declarations. No court has granted anything yet.</description><content:encoded><![CDATA[<p><em>Rating as of December 16, 2026: 8/10 · Pay Attention</em></p>
+<item><title>A Moscow Company Used Claude, ChatGPT and Other AI Tools to Lure Job Seekers Toward Russia&#x27;s War. At Least 15 Made It to Russia.</title><link>https://thebunkerscale.com/posts/ai-tools-ran-russian-war-recruitment-scheme/</link><guid isPermaLink="true">https://thebunkerscale.com/posts/ai-tools-ran-russian-war-recruitment-scheme/</guid><pubDate>Wed, 16 Dec 2026 13:00:00 +0000</pubDate><description>Anthropic, OpenAI and Meta say a Moscow software company used AI tools as the back office of a scheme that promised job seekers in poor countries noncombat work in Russia, with the aim of enlisting them as soldiers. Anthropic counted at least 15 people recorded as arriving in Russia. Humans ran it, and the companies have banned the accounts.</description><content:encoded><![CDATA[<p><em>Rating as of December 16, 2026: 6/10 · Eyebrow Raised</em></p>
+<p><em>Most of the AI misuse I rate involves data and computers. This one involves people being steered toward a war, and the AI was doing the paperwork.</em></p>
+<h2>What changed</h2>
+<p>On December 15, Anthropic published a report on what it calls "a deceptive recruitment operation for Russia's war in Ukraine" [1]. OpenAI published its own report on the same operation [2], and Anthropic's report includes a statement from Meta, which says it found the network on Facebook, Instagram, WhatsApp and Threads [1].</p>
+<p>Here's what the companies say happened:</p>
+<ul>
+<li><strong>Who ran it.</strong> Anthropic says it assesses "with high confidence" that the operation was developed and managed by Skala Technologies LLC, "a software services company registered in Moscow" [1]. OpenAI names the same company and says it worked through "two front brands," OneClickVisa and ReloCare [2]. Anthropic says it was run by "a team of at least 52 people" [1]. OpenAI says "about 50 individuals" [2].</li>
+<li><strong>The pitch.</strong> Economically vulnerable job seekers "in low-income countries such as Zimbabwe, the Democratic Republic of Congo, and Ecuador" were offered noncombat jobs, with "a one-time payment of around $15,000 USD and a monthly salary of around $2,500" [1]. Anthropic says the recruits "were meant to be enlisted as frontline soldiers when they arrived in Russia" [1].</li>
+<li><strong>The reach.</strong> Anthropic says paid ads ran on Facebook and Instagram "in at least nine countries" [1]. OpenAI says the operation targeted people in "about 20 countries in Africa, the Middle East, Asia, and South America" [2]. Those are different measures (where ads ran versus who was targeted), not a contradiction.</li>
+<li><strong>The people.</strong> From the records it examined, Anthropic says "about 190 people entered the recruitment pipeline in September 2026," "At least 61 were processed for visas," and "At least 15 were recorded as having arrived in Russia." It adds: "One person was recorded as having enlisted in the Russian Armed Forces" [1]. OpenAI says the operators "claimed just over 70,000 leads globally" but "may have only signed about 70 recruits since 2025" [2].</li>
+</ul>
+<p>What the AI actually did:</p>
+<ul>
+<li><strong>Claude was the "back office."</strong> Anthropic says Claude was used to build and maintain the operation's customer tracking system, draft recruitment scripts in English, French and Spanish, build a OneClickVisa phone app, produce payroll sheets, plan travel routes, and find WhatsApp, Facebook and Telegram groups to join [1].</li>
+<li><strong>ChatGPT made images and translated.</strong> OpenAI says the operators used ChatGPT "to create generic images for the websites" and "to translate messages back and forth," and asked it to help refine prompts for another company's AI to make fake video testimonials [2]. OpenAI says the operation used about ten AI tools in all, including Codex, Claude, Grok, Gemma, Qwen and Cursor [2].</li>
+<li><strong>Some requests were refused.</strong> Anthropic says Claude refused several, "including when it was asked to falsify a Zimbabwean bank statement to show proof of funds" [1].</li>
+</ul>
+<p>What the companies did: Anthropic banned the accounts it found, then banned new ones the operators created, and says it is "introducing a dedicated policy, detection, and review process for deceptive recruitment activity" [1]. OpenAI says it "banned accounts and set up recidivist detection" (catching banned users who come back) and shared information with security researchers, "relevant authorities and the public" [2]. Meta says it "removed the network" and banned the associated WhatsApp accounts [1].</p>
+<p>What we <strong>don't</strong> know:</p>
+<ul>
+<li><strong>What happened to the people who went.</strong> Anthropic's figures come from the operation's own records and are given as "at least" counts [1]. Beyond the one recorded enlistment, Anthropic says only that those who traveled "may have been enlisted" [1].</li>
+<li><strong>Whether anyone was paid what they were promised.</strong> Anthropic says it could not verify this [1].</li>
+<li><strong>Meta's numbers.</strong> I couldn't open Meta's own report, so everything here about Meta comes from its statement as quoted by Anthropic [1].</li>
+</ul>
+<h2>Why it matters</h2>
+<p>Russia recruiting foreigners with false job offers was already being reported before this, and Anthropic's report cites that earlier reporting [1]. What's new is the inside view: three of the biggest AI companies describing, from their own logs, how a scheme that put real people on a path toward a war zone ran on their tools.</p>
+<p>The uncomfortable part is how ordinary the AI work was. A customer database, a phone app, payroll spreadsheets, translations, stock images. Almost none of that looks harmful one request at a time, which is exactly why it's hard to catch. Claude refused the obviously fraudulent asks, like faking a bank statement [1], but the boring software got built anyway. That's not an AI doing something on its own. It's a small company getting a lot more done with a lot fewer programmers.</p>
+<p>It also matters that the companies worked together. Anthropic, OpenAI and Meta each saw a different slice (the back office, the images and translations, the ads and chats) and published their findings this week [1][2]. That kind of sharing is what lets a burned operator get spotted when it shows up somewhere else.</p>
+<p>If you or someone you know is looking at overseas job offers: an offer of large payments for driving or technical work in a country at war, arranged through a visa agency you found in an ad or a group chat, is worth checking with your government's foreign ministry or labor office before anyone gets on a plane.</p>
+<h2>What you can probably ignore</h2>
+<p><strong>"AI is recruiting soldiers by itself."</strong> Both companies describe people directing the tools [1][2]. The AI built software and wrote and translated text. Humans ran the scheme.</p>
+<p><strong>"Thousands of people were tricked into fighting."</strong> The operators claimed about 70,000 leads, but OpenAI says they may have signed only about 70 recruits since 2025 [2], and Anthropic's records show 15 arrivals and one recorded enlistment [1]. Every one of those is a real person, and Anthropic's are "at least" counts, but this is not thousands.</p>
+<p><strong>"AI companies are helping Russia's war effort."</strong> The companies found the operation, banned it and published the details [1][2]. Being misused and catching it is not the same as helping.</p>
+<h2>Why it earned this rating</h2>
+<p>On the side of a higher number:</p>
+<ul>
+<li>Real people were moved through a deceptive pipeline toward a war, with at least 15 recorded arriving in Russia and one recorded enlisting [1].</li>
+<li>AI tools from many companies, about ten in all, were part of how it ran [2].</li>
+<li>A lab changed its safeguards because of it, adding a dedicated detection and review process [1].</li>
+<li>Most of what the AI did looked harmless request by request, which is a hard problem for safeguards everywhere.</li>
+</ul>
+<p>On the side of a lower number:</p>
+<ul>
+<li>Humans directed everything. There's no claim the AI acted on its own [1][2].</li>
+<li>The AI's role was ordinary software, images and translation, the kind of work a hired team could do. Deceptive recruitment for this war was happening before and doesn't depend on AI [1].</li>
+<li>The confirmed numbers are small, and the operation is now banned across three major platforms [1][2].</li>
+<li>The figures come from the companies' own investigations. I haven't seen independent confirmation from a government.</li>
+</ul>
+<p>I put this at <strong>6</strong>, level with <a href="https://thebunkerscale.com/posts/one-person-twelve-ai-agents-taiwan-emergency-services/">one person running twelve AI agents against targets including Taiwan's emergency services</a>: people using AI to do much more harm than their numbers would suggest, caught and shut down by a lab. It sits below the <a href="https://thebunkerscale.com/posts/ai-attacks-state-unemployment-systems/">AI-assisted attacks on state unemployment systems</a> at 7, where public services went offline for many people. If you'd rate it higher because this is about human lives rather than computers, I understand that, and I went back and forth. What held me at 6 is that AI made the scheme more efficient without changing what kind of scheme it was.</p>
+<h2>What I'm watching next</h2>
+<ul>
+<li><strong>The people.</strong> Any word from governments or rights groups on what happened to those who travelled to Russia.</li>
+<li><strong>Government action.</strong> Whether Zimbabwe, South Africa, other targeted countries, or sanctions authorities act against Skala Technologies or the front brands.</li>
+<li><strong>Recidivism.</strong> Whether the same operators turn up again under new names, which all three companies say they're watching for [1][2].</li>
+<li><strong>The same playbook elsewhere.</strong> Whether other deceptive recruitment or trafficking operations surface using AI as their back office.</li>
+</ul>
+<blockquote class="bunker-check">
+<p><strong>Bunker Check</strong></p>
+<p><strong>Current rating:</strong> 6/10 · Eyebrow Raised</p>
+<p><strong>Direction:</strong> Holding</p>
+<p><strong>Could move higher if:</strong> recruits are confirmed killed or injured after being brought in this way, governments confirm a much larger scale, or similar AI-run recruitment operations turn up elsewhere.</p>
+<p><strong>Could move lower if:</strong> the numbers turn out to be inflated by the operators' own records, or the scheme proves to have collapsed quickly after the bans with no further arrivals.</p>
+</blockquote>
+<p>Bunker status: the shovel stays in the garage. This one isn't about AI going rogue. It's about people using it to do something cruel more efficiently, and the companies catching it. If a job offer abroad sounds too good to be true, call the embassy first.</p>
+<h2>Sources</h2>
+<ol>
+<li>Anthropic, "Disrupting the use of Claude in a deceptive recruitment operation for Russia's war in Ukraine," December 15, 2026 (primary source). Includes Meta's statement. <a href="https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia" rel="noopener">https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia</a></li>
+<li>OpenAI, "Disrupting and warning of Russian deceptive war recruitment across the internet," December 2026 (primary source). <a href="https://oai.link/disrupting-deceptive-war-recruitment-russia" rel="noopener">https://oai.link/disrupting-deceptive-war-recruitment-russia</a></li>
+</ol>]]></content:encoded></item><item><title>Four States Sued the AI Giants and Asked a Court to Say Stop. Nobody Is Asking for Money.</title><link>https://thebunkerscale.com/posts/four-states-sue-ai-giants-independent-oversight/</link><guid isPermaLink="true">https://thebunkerscale.com/posts/four-states-sue-ai-giants-independent-oversight/</guid><pubDate>Wed, 16 Dec 2026 13:00:00 +0000</pubDate><description>The attorneys general of Rhode Island, Kentucky, New Mexico and New Hampshire sued OpenAI, Anthropic, Google, Meta, SpaceX and four Chinese AI companies in federal court, asking for an injunction that would halt high-risk model development until independent monitors verify the systems are reasonably safe. Sixteen experts and whistleblowers filed declarations. No court has granted anything yet.</description><content:encoded><![CDATA[<p><em>Rating as of December 16, 2026: 8/10 · Pay Attention</em></p>
 <p><em>For two years the argument has been about whether anyone outside the labs gets to check the labs' work. Today four states stopped arguing and filed. The question now sits with a federal judge: who gets to say stop?</em></p>
 <h2>What changed</h2>
 <p>On December 16, the attorneys general of Rhode Island, Kentucky, New Mexico and New Hampshire filed suit in federal court in Rhode Island against the biggest AI developers in the United States and China [1][2][3]. The American defendants are OpenAI, Anthropic, Google, Meta and SpaceX. The Chinese defendants are Alibaba, DeepSeek, Moonshot AI and Z.ai [2].</p>
