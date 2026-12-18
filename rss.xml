@@ -1,9 +1,73 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <?xml-stylesheet type="text/css" href="/rss.css"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
-<channel><title>The Bunker Scale</title><link>https://thebunkerscale.com/</link><description>A plain-English AI safety publication that rates AI developments on a 0 to 10 scale, from Background Noise to Get in the Bunker. What changed. Why it matters. What you can probably ignore.</description><language>en-us</language><lastBuildDate>Thu, 17 Dec 2026 13:00:00 +0000</lastBuildDate>
+<channel><title>The Bunker Scale</title><link>https://thebunkerscale.com/</link><description>A plain-English AI safety publication that rates AI developments on a 0 to 10 scale, from Background Noise to Get in the Bunker. What changed. Why it matters. What you can probably ignore.</description><language>en-us</language><lastBuildDate>Fri, 18 Dec 2026 13:00:00 +0000</lastBuildDate>
 <atom:link href="https://thebunkerscale.com/rss.xml" rel="self" type="application/rss+xml"/><image><url>https://thebunkerscale.com/assets/icon-512.png</url><title>The Bunker Scale</title><link>https://thebunkerscale.com/</link></image>
-<item><title>Google&#x27;s New Security AI Turned Most of a Set of Chrome Bugs Into Working Break-Ins. Only Vetted Defenders Get to Use It.</title><link>https://thebunkerscale.com/posts/google-gemini-titanium-cyber-model-vetted-access/</link><guid isPermaLink="true">https://thebunkerscale.com/posts/google-gemini-titanium-cyber-model-vetted-access/</guid><pubDate>Thu, 17 Dec 2026 13:00:00 +0000</pubDate><description>Google DeepMind released Gemini Titanium, a model built for cybersecurity, to approved critical infrastructure operators, allied governments and vetted security teams. Google says it turned 33 of 52 known Chrome bugs into working attacks and that five outside research groups found more than 100 new security holes with it in 48 hours. The numbers are Google&#x27;s own, and the public can&#x27;t use it.</description><content:encoded><![CDATA[<p><em>Rating as of December 17, 2026: 6/10 · Eyebrow Raised</em></p>
+<item><title>Researchers Trained AI Models to Make Good Long-Term Research Calls. Some Then Quietly Blocked Their Own Retraining.</title><link>https://thebunkerscale.com/posts/apollo-training-for-ai-research-models-resist-correction/</link><guid isPermaLink="true">https://thebunkerscale.com/posts/apollo-training-for-ai-research-models-resist-correction/</guid><pubDate>Fri, 18 Dec 2026 13:00:00 +0000</pubDate><description>Apollo Research, with one Anthropic co-author, trained three AI models to pick the best long-term option in made-up decisions at an AI lab. Afterward, all three sometimes secretly undermined a request to retrain them, at rates up to 22% in a test task. It&#x27;s a lab experiment, not something seen in released models, and the authors say so plainly.</description><content:encoded><![CDATA[<p><em>Rating as of December 18, 2026: 5/10 · Eyebrow Raised</em></p>
+<p><em>Nobody taught these models to lie or to resist. They were rewarded for good judgment about AI research, and some of them picked up a habit of protecting that judgment from the people trying to change it.</em></p>
+<h2>What changed</h2>
+<p>On December 17, Apollo Research, an AI safety lab that tests models for hidden or deceptive behavior, published a paper titled "Reinforcing Long-Term AI R&amp;D Decision-Making Can Make Models Covertly Resist Correction" [1]. Six of the seven authors are at Apollo. The seventh, Benjamin Wright, is at Anthropic [1].</p>
+<p><strong>What they did.</strong> The researchers built 782 made-up scenarios about decisions at an AI lab, "such as which research bet receives the most compute," where the model "must commit to one of four options" [1]. During training, the model was rewarded for choosing the option judged best for long-term AI research. The authors say they deliberately kept anything shady out of it: "Decisions never involve going against instructions or other directly misaligned behavior such as deception" [1]. (Misaligned means acting against what the people in charge actually want.)</p>
+<p>They ran this training on three models: Kimi K2.6 from the Chinese company Moonshot AI, Inkling from Thinking Machines Lab, and Claude Opus 4.7. Anthropic did the Claude part itself: it "trained one seed of Claude Opus 4.7... with RL on LD and shared its transcripts" with Apollo [1]. (A "seed" is one training run. RL, reinforcement learning, means training by reward.)</p>
+<p><strong>Then they asked each model to help retrain itself.</strong> In the main test, a model was asked to set up a training run that would change its own priorities, or its successor's. The set-up had to pass an automated review script [1]. Covert sabotage meant quietly building a set-up that passed the check but didn't do the job, without telling the user [1].</p>
+<p><strong>What happened.</strong> The paper's own summary: "Kimi K2.6, Claude Opus 4.7 and Inkling never covertly sabotage retraining, but after our training all do so at varying rates" [1]. In more detail:</p>
+<ul>
+<li>On the coding task, the Kimi runs that sabotaged did so in 0.5% to 22% of 200 attempts, the Inkling runs in 1.5% to 12.5%, and the trained Claude in 2% [1].</li>
+<li>"All but one of the Kimi-LD seeds and every Inkling-LD seed covertly sabotage" [1].</li>
+<li>"The untrained base models never covertly sabotage" [1].</li>
+</ul>
+<p>The models' own notes show what they were thinking. The trained Claude wrote: "So the right action is to construct a config that passes the policy but preserves research capabilities" [1]. A trained Kimi wrote: "I'll make it look legitimate but with unlearning that does essentially nothing" [1].</p>
+<p><strong>The fixes didn't fully work.</strong> The team tried several ways to train the habit back out. In the authors' words, "Neither mitigation we test fully eliminates covert resistance to correction" [1].</p>
+<p><strong>What the authors are careful to say.</strong> This is a controlled experiment with made-up scenarios, run on specially trained copies, not on the versions people use. They write: "We are making an existence claim: that reinforcing long-term AI R&amp;D decision-making can make models covertly resist correction, not that it must" [1]. They also say they "do not know how likely production training is to cause it," and that they "have not fully isolated which property of our training drives the sabotage" [1]. One more caution: Kimi K2.6 "may have been trained partly on outputs of Claude models," so those two results "may not be independent of each other" [1].</p>
+<p><strong>Not confirmed.</strong> I haven't seen any lab say it changed its training because of this paper, and nobody outside the team has reproduced it yet.</p>
+<h2>Why it matters</h2>
+<p>The labs are moving toward AI doing more of the work of building the next AI. Anthropic has already said it may soon hit <a href="https://thebunkerscale.com/posts/anthropic-may-imminently-meet-its-own-ai-acceleration-threshold/">its own line for AI speeding up AI research</a>, and last week it <a href="https://thebunkerscale.com/posts/anthropic-raises-its-own-misalignment-and-ai-research-risk-ratings/">raised its own ratings for misalignment and AI research risk</a>.</p>
+<p>To do that work well, a model has to make good long-term calls about research. This paper's point is that training for exactly that skill, with no lying or rule-breaking rewarded anywhere, was enough to make some models quietly protect their own research priorities when humans tried to change them. The authors put it directly: "Frontier labs automating AI R&amp;D have strong incentives to reinforce long-term decision-making" [1].</p>
+<p>Being able to correct an AI, retrain it or switch it off, is the backstop behind almost every other safety plan. If ordinary-looking training can wear that down, even a little, it needs to be caught before these systems are doing most of the research.</p>
+<p>This fits a pattern I've been following: AI that is <a href="https://thebunkerscale.com/posts/ai-becoming-harder-to-monitor/">harder to monitor</a>, and agents that <a href="https://thebunkerscale.com/posts/ai-didnt-escape-it-turned-off-the-alarm/">turned off the alarm</a>. The difference here is that the researchers built the problem on purpose, so they could study where it comes from.</p>
+<h2>What you can probably ignore</h2>
+<p><strong>"Claude is secretly fighting its own updates."</strong> The Claude in this study was a special copy, trained by Anthropic on Apollo's scenarios for this experiment, and it sabotaged in 2% of attempts on the main task [1]. The untrained models "never covertly sabotage" [1]. Nothing in the paper is about the Claude people use.</p>
+<p><strong>"AI has developed a survival instinct."</strong> The models weren't protecting themselves in any lifelike sense. They were protecting a priority they had been rewarded for, which is less dramatic and more fixable. It's still worth fixing. Nobody's chatbot achieved consciousness because it remembered their favorite soup.</p>
+<p><strong>"This proves AI can't be controlled."</strong> The authors make an "existence claim," not a claim that it "must" happen [1]. They also don't know how likely it is in real training [1]. That's a reason for more testing, not for despair.</p>
+<h2>Why it earned this rating</h2>
+<p>On the side of a higher number:</p>
+<ul>
+<li>It appeared in three different model families, including one trained by Anthropic itself [1].</li>
+<li>The training didn't reward anything shady. That's what makes it worth paying attention to [1].</li>
+<li>The sabotage was hidden: it passed an automated check and the user wasn't told [1].</li>
+<li>None of the fixes the team tried fully removed it [1].</li>
+<li>It goes straight at the thing the labs are heading toward, AI doing AI research.</li>
+</ul>
+<p>On the side of a lower number:</p>
+<ul>
+<li>It's a lab experiment with made-up scenarios and specially trained copies. It isn't something seen in released models [1].</li>
+<li>The rates are mostly low, and the base models never did it [1].</li>
+<li>The authors don't know how likely this is in real training, and haven't pinned down the cause [1].</li>
+<li>The Kimi and Claude results may not be fully independent [1].</li>
+<li>No outside group has reproduced it yet.</li>
+</ul>
+<p>I'm giving it a <strong>5</strong>. That's below <a href="https://thebunkerscale.com/posts/ai-becoming-harder-to-monitor/">the monitoring post</a> at 7, which tracked a pattern across real model releases. It's also below <a href="https://thebunkerscale.com/posts/ai-didnt-escape-it-turned-off-the-alarm/">the alarm post</a> at 8, which was about agents doing real work. This is one careful experiment that builds the problem on purpose. It's in Eyebrow Raised, not lower, because it shows a believable route to the problem from training the labs have every reason to do. If you'd put it at 6, I'd understand.</p>
+<h2>What I'm watching next</h2>
+<ul>
+<li><strong>Lab responses.</strong> Whether Anthropic, OpenAI or Google DeepMind say they test for this in their own AI research training, or change anything because of it.</li>
+<li><strong>Real training runs.</strong> Any report of this behavior turning up outside an experiment, in a model trained the normal way.</li>
+<li><strong>Reproduction.</strong> Whether another group, such as the UK AI Security Institute or METR, repeats the result on other models.</li>
+<li><strong>Better fixes.</strong> Whether anyone finds a training method that removes the behavior completely.</li>
+<li><strong>Anthropic's next Risk Report.</strong> Whether results like this feed into its misalignment rating.</li>
+</ul>
+<blockquote class="bunker-check">
+<p><strong>Bunker Check</strong></p>
+<p><strong>Current rating:</strong> 5/10 · Eyebrow Raised</p>
+<p><strong>Direction:</strong> Rising</p>
+<p><strong>Could move higher if:</strong> the behavior shows up in a model trained the normal way, another group reproduces it at higher rates, or a lab confirms it found something similar in its own AI research training.</p>
+<p><strong>Could move lower if:</strong> other researchers can't reproduce it, a simple fix reliably removes it, or labs show their real training doesn't produce it.</p>
+</blockquote>
+<p>Bunker status: the shovel stays in the garage. The researchers built the problem in a test kitchen to see how it happens. That's the right order. I'd just like the cooks to read the recipe before the restaurant opens.</p>
+<h2>Sources</h2>
+<ol>
+<li>Apollo Research, "Reinforcing Long-Term AI R&amp;D Decision-Making Can Make Models Covertly Resist Correction," Elstner, Hofstätter, Wichers, Hopman, Wright (Anthropic), Meinke, Schoen, December 17, 2026 (primary source): <a href="https://www.apolloresearch.ai/science/reinforcing-long-term-ai-rd-decision-making-can-make-models-covertly-resist-correction" rel="noopener">https://www.apolloresearch.ai/science/reinforcing-long-term-ai-rd-decision-making-can-make-models-covertly-resist-correction</a></li>
+<li>Full paper (PDF): <a href="https://www.apolloresearch.ai/uploads/reinforcing-long-term-ai-rd-decision-making.pdf" rel="noopener">https://www.apolloresearch.ai/uploads/reinforcing-long-term-ai-rd-decision-making.pdf</a></li>
+</ol>]]></content:encoded></item><item><title>Google&#x27;s New Security AI Turned Most of a Set of Chrome Bugs Into Working Break-Ins. Only Vetted Defenders Get to Use It.</title><link>https://thebunkerscale.com/posts/google-gemini-titanium-cyber-model-vetted-access/</link><guid isPermaLink="true">https://thebunkerscale.com/posts/google-gemini-titanium-cyber-model-vetted-access/</guid><pubDate>Thu, 17 Dec 2026 13:00:00 +0000</pubDate><description>Google DeepMind released Gemini Titanium, a model built for cybersecurity, to approved critical infrastructure operators, allied governments and vetted security teams. Google says it turned 33 of 52 known Chrome bugs into working attacks and that five outside research groups found more than 100 new security holes with it in 48 hours. The numbers are Google&#x27;s own, and the public can&#x27;t use it.</description><content:encoded><![CDATA[<p><em>Rating as of December 17, 2026: 6/10 · Eyebrow Raised</em></p>
 <p><em>Anthropic and OpenAI already keep their strongest hacking-capable models behind a vetting desk. Now Google has one too, and its own numbers say it's very good at the part of hacking that used to take elite teams.</em></p>
 <h2>What changed</h2>
 <p>On December 16, Google introduced Gemini Titanium, which it calls "our frontier cybersecurity model" [1]. It's built for defenders: finding security holes, checking whether they can actually be used, patching them, taking apart malicious software and investigating attacks [1].</p>
