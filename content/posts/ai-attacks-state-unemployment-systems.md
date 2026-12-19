@@ -1,16 +1,34 @@
 ---
 title: An Official Says AI Attacks Hit Unemployment Systems in at Least 17 States. At Least Seven Took Their Websites Offline.
 date: 2026-12-10
-rating: 7
+rating: 8
+rating_history:
+  - date: 2026-12-10
+    rating: 7
+    note: Original rating.
+  - date: 2026-12-19
+    rating: 8
+    note: Kansas confirmed on the record that AI was used to break into its unemployment system, and the outages have dragged on for two weeks, with checks suspended for tens of thousands of people.
 slug: ai-attacks-state-unemployment-systems
 type: Safety Watch
-description: An official in an affected state told the Associated Press that artificial intelligence attacks have hit the unemployment insurance systems of at least 17 U.S. states since December 4, and that at least seven took their claimant websites offline. The attackers appear to be filing claims in dead people's names and changing claimants' bank details. No state has said on the record that AI was involved, and no losses have been confirmed.
+description: An official in an affected state told the Associated Press that artificial intelligence attacks have hit the unemployment insurance systems of at least 17 U.S. states since December 4, and that at least seven took their claimant websites offline. The attackers appear to be filing claims in dead people's names and changing claimants' bank details. Since then, Kansas has confirmed on the record that AI was used to get into its system, and the Wall Street Journal reports almost 40 states have been hit. No losses have been confirmed.
 ---
-*Rating as of December 10, 2026: 7/10 · Pay Attention*
+*Rating as of December 19, 2026: 8/10 · Pay Attention*
 
 *Most of the AI-linked attacks I've rated were after data. The ones described here look like they're after the money people live on between jobs, in the weeks before the holidays.*
 
 ## What changed
+
+**Update, December 19, 2026:** Two of the things I said would move this rating have happened.
+
+- **A state confirmed AI on the record.** The Kansas Department of Labor said in a December 15 press release that "the attack has been contained, and the investigation has confirmed that artificial intelligence (AI) was used to gain unauthorized access to the UI system" [4]. It says it is "rebuilding parts of the system to further strengthen it against these types of AI driven cyberattacks" [4]. The release doesn't name who is speaking for the department or say what the AI actually did, and the department has turned down interview requests from KCTV5 [4][5].
+- **The disruption has lasted.** Kansas found suspicious activity on December 7 and shut off public access on December 8. It hopes to take claims and pay benefits by phone early next week, depending on security reviews, and has no date for bringing its website back [4][5]. CBS News reported on December 18 that unemployment systems in Georgia, Kansas, Maryland, Maine and Mississippi were offline, and that Connecticut's site was down "to prevent the theft of funds and claimant information during a cyberattack." One laid-off Connecticut carpenter told CBS she had $83 left in her checking account [6].
+
+The scale has also grown. CBS, citing the Wall Street Journal, reports the attacks "have impacted almost 40 state unemployment-insurance systems, causing several states to suspend unemployment checks to tens of thousands of jobless workers" [6]. The Labor Department did not confirm that number to CBS [6], and the Journal's figure comes from people it didn't name. On December 12 the Social Security Administration said it had taken "preventative action, temporarily suspending connections with state unemployment insurance systems" [7].
+
+What still hasn't been confirmed: any stolen money. Kansas says "there are no indications that claim records were changed or claimant accounts were taken over" and "it does not appear that fraudulent claims were filed" [4]. Missouri, whose system is back online, says its preliminary findings point to information "obtained from the dark web," not AI [5]. No federal agency has said on the record that AI was used.
+
+The original post from December 10 follows.
 
 The Associated Press reported late on December 9 that "artificial intelligence attacks" have hit the unemployment insurance systems of at least 17 states over six days, "causing at least seven to take their portals offline" [1]. The source is one official in an affected state "who was not authorized to speak publicly about the situation" [1]. The attacks began on Friday, December 4 [1][2].
 
@@ -72,26 +90,28 @@ On the side of a lower number:
 - The AP says not every outage it found is clearly tied to the attacks [1].
 - Benefit fraud with stolen identities is an old problem. Without details, it's hard to say how much AI changed besides speed and scale.
 
-I put this at **7**, level with [Switzerland's confirmed AI agent attacks](/posts/switzerland-ai-agents-five-cyberattacks/) and a notch below [the attacks on Canada, Britain and the U.S. governments](/posts/canada-britain-us-ai-enabled-attacks-on-government/) at 8. The scale here is bigger than any of those, and Britain's benefits outage was a close match. But in that story, a prime minister and two national governments said on the record that AI-enabled tools were used. Here, that claim comes from one person who couldn't be named. If you'd rate it 8 because the target is people's rent money and the number of states is large, I understand, and a single on-the-record confirmation would get me there.
+**Update, December 19, 2026:** I wrote below that "a single on-the-record confirmation would get me there." Kansas gave one [4], and the outages have now run long enough that people are going without checks before the holidays [6]. Both were on my list of things that would move this up, so it goes to **8**, level with [the attacks on Canada, Britain and the U.S. governments](/posts/canada-britain-us-ai-enabled-attacks-on-government/). It stays in Pay Attention rather than higher because no money has been confirmed stolen, Kansas says it found no fraudulent claims [4], one state points to ordinary stolen data instead of AI [5], and nobody has said what the AI actually did. If you'd keep it at 7 until a federal agency says the same thing, that's a fair reading.
+
+Original reasoning, December 10: I put this at **7**, level with [Switzerland's confirmed AI agent attacks](/posts/switzerland-ai-agents-five-cyberattacks/) and a notch below [the attacks on Canada, Britain and the U.S. governments](/posts/canada-britain-us-ai-enabled-attacks-on-government/) at 8. The scale here is bigger than any of those, and Britain's benefits outage was a close match. But in that story, a prime minister and two national governments said on the record that AI-enabled tools were used. Here, that claim comes from one person who couldn't be named. If you'd rate it 8 because the target is people's rent money and the number of states is large, I understand, and a single on-the-record confirmation would get me there.
 
 ## What I'm watching next
 
-- **An on-the-record AI confirmation.** From the Labor Department, CISA, the FBI or any state, ideally with what the AI actually did.
+- **What the AI did.** Kansas has confirmed AI was used [4]. The next step is the Labor Department, CISA or the FBI saying the same, and anyone explaining what the AI actually did.
 - **Losses.** Whether any payments were redirected or fake claims paid, and how much.
-- **The list of 17.** Which states, and whether the number grows.
+- **The full list.** The count has gone from 17 to almost 40, according to the Journal's unnamed sources [6]. Which states, confirmed by someone on the record.
 - **The criminal investigation.** Any official word from the Labor Department or its inspector general.
 - **How long portals stay down.** Every day offline is a day people can't file online, and this is landing right before the holidays.
 - **State revenue departments.** The LexisNexis executive warned they could be next [1]. Tax refund fraud attempts would be the next thing to look for.
 
 > **Bunker Check**
 >
-> **Current rating:** 7/10 · Pay Attention
+> **Current rating:** 8/10 · Pay Attention (raised from 7 on December 19)
 >
 > **Direction:** Rising
 >
-> **Could move higher if:** a federal agency or state confirms on the record that AI was used, money is confirmed stolen, or benefit payments to real claimants are disrupted for a long stretch.
+> **Could move higher if:** money is confirmed stolen at scale, a federal agency confirms AI drove the attacks and explains how, or portals stay down into January.
 >
-> **Could move lower if:** the AI link turns out to be thin, the attacks turn out to be ordinary identity fraud that was mostly caught, or the portals come back quickly with no losses.
+> **Could move lower if:** Kansas's AI finding turns out to be narrow or mistaken, the attacks turn out to be mostly ordinary identity fraud that was caught, or portals come back over the next week with no losses.
 
 Bunker status: the shovel stays in the garage. If you're waiting on an unemployment check, call your state's line, keep an eye on your bank details, and keep a few canned goods on the shelf for the week the website is down.
 
@@ -100,3 +120,7 @@ Bunker status: the shovel stays in the garage. If you're waiting on an unemploym
 1. Geoff Mulvihill, Associated Press, "AI attacks hit at least 17 states' unemployment systems and 7 take portals offline, AP source says," December 9 to 10, 2026, via SecurityWeek, ABC7 and CP24 (primary source). https://www.securityweek.com/ai-attacks-hit-at-least-17-states-unemployment-systems-and-7-take-portals-offline-ap-source-says/ and https://abc7ny.com/post/ai-attacks-hit-least-17-states-unemployment-systems-7-take-portals-offline-ap-source-says/20140234/ and https://www.cp24.com/news/world/2026/12/10/cyberattacks-hit-at-least-17-states-unemployment-systems-prompting-7-to-take-portals-offline-ap-source-says/
 2. CBS News and the Associated Press, "Suspected AI cyberattacks hit multiple state unemployment websites," December 10, 2026. https://www.cbsnews.com/news/outages-hit-multiple-state-unemployment-websites/
 3. Siladitya Ray, Forbes, "Unemployment Insurance Websites Go Offline Across Multiple U.S. States After Reported Cyberattacks," December 10, 2026. https://www.forbes.com/sites/siladityaray/2026/12/10/cyberattacks-target-unemployment-systems-in-at-least-17-states-forcing-several-offline/
+4. Kansas Department of Labor, "Kansas Department of Labor Provides Update on Cyberattack and Plans to Restore Unemployment Services," press release, December 15, 2026 (primary source). https://content.govdelivery.com/accounts/KSOG/bulletins/4368105
+5. KCTV5, "Kansas unemployment system could be down at least another week after AI attack," December 16, 2026. https://www.kctv5.com/2026/12/16/kansas-unemployment-system-could-be-down-least-another-week-after-ai-attack/
+6. Megan Cerullo, CBS News, "Cyberattacks are halting some state unemployment payments. One worker says she's down to $83," December 18, 2026. https://www.cbsnews.com/news/cyberattacks-shut-state-unemployment-systems-benefits/
+7. Geoff Mulvihill, Associated Press, "Social Security Administration cuts off some computer connections from states amid cyberattacks," December 12, 2026, via PBS NewsHour. https://www.pbs.org/newshour/nation/social-security-administration-cuts-off-some-computer-connections-from-states-amid-cyberattacks
