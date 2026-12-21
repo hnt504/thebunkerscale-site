@@ -3,7 +3,6 @@ title: My Own Ratings Started Scaring Me. So I Am Changing Them.
 date: 2026-12-21
 slug: founders-letter-dual-rating
 type: Briefing
-draft: true
 description: The Bunker Scale is splitting its single rating into two numbers, one for how worried we should be and one for how much a development matters.
 ---
 
