@@ -26,10 +26,27 @@ predictions with no new evidence, policy, capability or incident behind them. If
 that changed is how scary people sound, it belongs in a "What you can probably ignore" section,
 not its own post.
 
-## Rating
+## Rating: two numbers
+
+Not everything important is dangerous. Not everything dangerous makes headlines.
+Stay informed. Not alarmed.
+
+Every new post carries two ratings, because one number was doing two jobs:
+
+- **Bunker Rating** (`rating:`): how worried should we actually be? Existing six bands.
+  9 means credible, severe, potentially near-term danger. 10 means an active or imminent
+  catastrophic emergency. Protective moves can lower this number.
+- **Significance Rating** (`significance:`): how much does this matter? 0 No significance,
+  1-2 Minor, 3-4 Noteworthy, 5-6 Substantial, 7-8 Major, 9 Pivotal, 10 Historic.
+  A safety breakthrough can be Significance 10 and Bunker 1.
+
+Also required on dual-rated posts: `risk_direction`, `evidence_confidence`,
+`personal_action`, and `means_for_you` (one plain sentence). Legacy posts keep their
+single rating and are marked rated before the dual system; re-rate the archive in
+batches, newest first, preserving originals in `rating_history`.
 
 Use the bands and definitions on the How the Ratings Work page (`content/pages/how-the-ratings-work.html`).
-A rating weighs:
+A Bunker Rating weighs:
 
 - Is the capability new, or just described dramatically?
 - Controlled experiment or the real world?
@@ -45,7 +62,7 @@ Rules of thumb:
 - **Be consistent.** Before settling on a number, look at how similar past posts were rated (the Ratings page lists them all). If this one is rated differently, say why.
 - **The difference between 7 and 8** is usually autonomy, real-world consequences, reproducibility, and how much it changes what we thought current systems could do.
 - **9 and 10 are meant to be rare.** 10 requires real-world, immediate or fast-developing, potentially catastrophic consequences that safeguards are struggling to contain. Predictions, interviews and stretched lab results never qualify.
-- **Good news gets rated too,** usually low, with the reassurance explained. Don't invent new labels ("Important, but reassuring"); use the six bands.
+- **Good news gets rated too.** Protective developments usually score low on Bunker and can score high on Significance. That split is the point.
 - **A rating is not a probability** and not a verdict on whether AI is good or bad. It's a current reading.
 - **Ratings change in public.** When new evidence moves one, update it with a `rating_history` entry (see `PUBLISHING.md`). The goal is not to defend yesterday's number.
 
