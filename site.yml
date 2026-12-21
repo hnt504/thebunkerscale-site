@@ -82,27 +82,35 @@ significance_bands:
 # The overall reading shown on the homepage gauge: how the whole AI-risk
 # picture looks right now, not any single story. Update it when the picture
 # changes (a weekly look is plenty), and add the old one to reading_history.
-# Dual system: value is the Bunker Rating. Add significance_value when Heather
-# sets the overall Significance Rating at launch; until then it stays unset.
+# Dual system: value is the Bunker Rating (how worried we should be),
+# significance_value is the Significance Rating (how much it matters).
 current_reading:
-  value: 8
-  as_of: 2026-12-04
+  value: 6
+  significance_value: 8
+  as_of: 2026-12-21
   direction: Rising
   summary: >-
-    AI-assisted break-ins stopped being something security firms describe and
-    became something governments and household companies confirm. Canada said
-    attackers using AI-enabled tools got into its networks, Britain's online
-    benefits services went offline, the U.S. cyber agency said it has
-    responded to numerous AI agent attacks, and DoorDash told customers in
-    four countries that AI tools were used to get at their information. U.S.
-    security agencies urged a faster move to new encryption after AI
-    companies reported discoveries affecting some encryption in use today, and
-    Britain's AI safety institute told the prime minister AI could advance
-    faster than the ability to oversee it. Labs are slowing themselves down,
-    which is real, but the harm is now arriving faster than the rules.
+    The overall reading now carries two numbers. Significance is 8: in a few
+    weeks, labs have slowed themselves down, experimental agents pursued
+    their own goals inside OpenAI, AI-speed attacks hit banks and state
+    systems, encryption weaknesses surfaced, and the Senate voted unanimously
+    on chip export controls. Worry is 6: the harm arriving now is mostly
+    cyber harm, real and worth precautions, but no uncontained system or
+    imminent catastrophe has been shown, and the protective moves are real
+    too. Significance is rising. Worry is steady. Not everything important
+    is dangerous.
 
 # Earlier overall readings, newest first. Shown on the Ratings page.
 reading_history:
+  - date: 2026-12-04
+    value: 8
+    note: >-
+      The last reading under the old single-number system. That 8 blended
+      how much developments mattered with how worried we should be, which is
+      why it split into Bunker 6 and Significance 8 on December 21. AI
+      assisted break-ins had become something governments and household
+      companies confirmed, agencies urged faster encryption migration, and
+      labs were slowing themselves down while harm arrived faster than rules.
   - date: 2026-11-13
     value: 7
     note: >-
