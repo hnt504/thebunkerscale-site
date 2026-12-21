@@ -1,5 +1,5 @@
 {% macro badge(post) -%}
-{%- if post.rating is not none -%}<span class="badge" style="--c:{{ post.band.color }}">{{ post.rating }}/10 · {{ post.band.name|upper }}</span>
+{%- if post.rating is not none -%}<span class="badge" style="--c:{{ post.band.color }}">BUNKER {{ post.rating }}/10 · {{ post.band.name|upper }}</span>{% if post.significance is not none %} <span class="badge sig" style="--c:{{ post.significance_band.color }}">SIGNIFICANCE {{ post.significance }}/10 · {{ post.significance_band.name|upper }}</span>{% endif %}
 {%- else -%}<span class="badge plain">{{ (post.kicker or 'Post')|upper }}</span>{%- endif -%}
 {%- endmacro %}
 
