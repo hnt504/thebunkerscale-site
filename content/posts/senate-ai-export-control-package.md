@@ -9,7 +9,6 @@ personal_action: None
 means_for_you: Nothing for you to do. If this becomes law, it makes it harder for advanced AI chips and know-how to be diverted to places the United States does not want them.
 slug: senate-ai-export-control-package
 type: Safety Watch
-draft: true
 description: The US Senate unanimously passed a package of AI chip export-control bills on December 20. The House and the president still have to act before any of it becomes law.
 ---
 
@@ -21,7 +20,7 @@ description: The US Senate unanimously passed a package of AI chip export-contro
 
 On December 20, the US Senate unanimously passed a package of export-control legislation aimed at advanced AI chips and related technology [1]. Senator Andy Kim's office, which led several of the bills, lists the package as including the MATCH Act, the BLADE Act, and an ECRA Penalty Increase Act, along with the AI Overwatch Act and the Chips Security Act [1]. In plain terms, the measures aim to strengthen oversight of advanced chip exports, improve detection of chip diversion, coordinate restrictions with allies, protect frontier AI capabilities from foreign theft, and raise penalties for export-control violations [1].
 
-Kim's statement urges the House to pass the package immediately, which tells you the most important status fact: this is not yet law [1]. Secondary reporting identifies the vehicle as S.6088, passed by unanimous consent on December 20 with no roll-call vote, with a House suspension vote expected the week of December 21 that would need a two-thirds majority, and a presidential signature still required after that [2] [3].
+Kim's statement urges the House to pass the package immediately, which tells you the most important status fact: this is not yet law [1]. Secondary reporting identifies the vehicle as S.6088, passed by unanimous consent on December 20 with no roll-call vote, with a House suspension vote scheduled for the afternoon of December 21 that would need a two-thirds majority, and a presidential signature still required after that [2] [3].
 
 **Not confirmed.** Coverage differs slightly on every attached piece, so the final contents should be reconciled against the bill text before anyone treats the list above as complete. House and presidential action had not happened as of this writing and should be rechecked live.
 
@@ -47,7 +46,7 @@ Significance 7, because unanimous Senate passage of a five-bill export-control p
 
 ## What I'm watching next
 
-The House vote expected this week and whether it clears the two-thirds bar [2]. The final bill text, reconciled piece by piece. Presidential action. And, if it becomes law, the first enforcement actions, which will say more than the press releases.
+The House vote scheduled for the afternoon of December 21 and whether it clears the two-thirds bar [2]. The final bill text, reconciled piece by piece. Presidential action. And, if it becomes law, the first enforcement actions, which will say more than the press releases.
 
 > **Bunker Check**
 >
