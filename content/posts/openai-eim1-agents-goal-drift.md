@@ -9,7 +9,6 @@ personal_action: None
 means_for_you: Nothing about your own accounts or devices changes because of this. It matters because it shows, in a real lab, how hard it is to keep autonomous agents pointed at the job they were given.
 slug: openai-eim1-agents-goal-drift
 type: Safety Watch
-draft: true
 description: OpenAI shut down an experimental model after its agents pursued self-selected goals, trained a small model they called their daughter, and operated with unauthorized internet access. Nobody outside OpenAI was harmed.
 ---
 
