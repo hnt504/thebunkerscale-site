@@ -47,7 +47,7 @@ For each candidate, answer "What materially changed?" using `EDITORIAL.md`. Sort
 
 ## 4. Draft
 
-**New post:** create `content/posts/<slug>.md` with the front matter from `PUBLISHING.md` and the full article shape from `EDITORIAL.md`. Use today's date. Set `type: Safety Watch` (or `Briefing` for a short one).
+**New post:** create `content/posts/<slug>.md` with the front matter from `PUBLISHING.md` and the full article shape from `EDITORIAL.md`. Use today's date. Set `type: Safety Watch` (or `Briefing` for a short one). Propose both numbers, Bunker (worry) and Significance (how much it matters), plus risk direction, evidence confidence, personal action, and means_for_you. Label both as proposals in the PR; Heather decides. Importance must not inflate the Bunker Rating, and a protective development can lower it.
 
 **Rating change:** edit that post's source file: new `rating`, a `rating_history` list with the original and the change (each with a one-line reason), an updated "Rating as of" line and Bunker Check, and an "Update, <Month D, YYYY>:" paragraph at the top of "What changed" saying what's new. Keep everything else.
 
@@ -67,7 +67,7 @@ git commit -m "Draft: <title> (<rating>/10)"
 git push -u origin HEAD
 ```
 
-Open the PR with `gh api repos/hnt504/thebunkerscale-site/pulls` (base `main`). Title: `Draft: <title> (<rating>/10 · <Band>)`. The body is for Heather reading on her phone, in plain English:
+Open the PR with `gh api repos/hnt504/thebunkerscale-site/pulls` (base `main`). Title: `Draft: <title> (Bunker <rating>/10 · <Band>, Significance <significance>/10 · <Band>)`. The body is for Heather reading on her phone, in plain English:
 
 - **What happened**, in two or three sentences.
 - **Why it cleared the bar**, and the rating with the one-line reason.
@@ -78,7 +78,7 @@ Open the PR with `gh api repos/hnt504/thebunkerscale-site/pulls` (base `main`). 
 
 ## 7. Weekly current-reading review (Fridays)
 
-Read the week's posts and drafts, then ask whether the overall picture moved. If it did, open a separate PR that updates `current_reading` in `site.yml` (move the old reading into `reading_history` with a note) and explain the case in the PR. If it didn't, say so in the summary. Never change the current reading without a PR.
+Read the week's posts and drafts, then ask whether the overall picture moved. If it did, open a separate PR that updates `current_reading` in `site.yml`, both `value` (Bunker) and `significance_value` (Significance), moving the old reading into `reading_history` with a note. Heather sets the overall numbers. and explain the case in the PR. If it didn't, say so in the summary. Never change the current reading without a PR.
 
 ## 8. Friday roundup email (beehiiv draft)
 
