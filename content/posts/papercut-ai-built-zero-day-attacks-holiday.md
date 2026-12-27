@@ -1,6 +1,6 @@
 ---
-title: A Printer Software Company Says AI-Built Attacks Are Hitting Its Servers. Its Advice Is to Unplug Them From the Internet Until the Fix Ships.
-date: 2026-12-25
+title: PaperCut Says AI-Built Attacks Are Hitting Customers' Print Servers. It Says Consider Taking Exposed Ones Offline Until the Fix Ships.
+date: 2026-12-27
 rating: 5
 significance: 5
 risk_direction: Rising
@@ -9,12 +9,12 @@ personal_action: Only if your organization runs a PaperCut NG or MF server
 means_for_you: If you don't look after a PaperCut print server, nothing changes for you today; if your workplace or school uses one, make sure whoever runs IT has seen PaperCut's notice before they log off for the holidays.
 slug: papercut-ai-built-zero-day-attacks-holiday
 type: Safety Watch
-description: PaperCut says attackers are using complex AI-generated attack chains against internet-facing NG/MF print servers before a fix exists, and that Anthropic's security researchers helped spot it. The fix is due December 28 (US time). Until then, PaperCut's advice is to take exposed servers off the internet.
+description: PaperCut says attackers are using complex AI-generated attack chains against internet-facing NG/MF print servers before a fix exists, and that Anthropic's security researchers helped spot it. The fix is due December 28 (US time). Until then, PaperCut says to consider taking internet-facing servers off the internet.
 ---
 
-*Rating as of December 25, 2026: Bunker 5/10 · Eyebrow Raised | Significance 5/10 · Substantial*
+*Rating as of December 27, 2026: Bunker 5/10 · Eyebrow Raised | Significance 5/10 · Substantial*
 
-*This isn't a lab test. A real software vendor is telling real customers that AI-built attacks are hitting them right now, timed for when the IT staff are away.*
+*This isn't a lab test. A real software vendor is telling real customers that AI-built attacks are hitting them right now, timed for when the IT staff are away. One caveat up front: Anthropic has not confirmed any of this in its own words, no victims have been named, and the AI claim rests on PaperCut's account of confidential briefings.*
 
 ## What changed
 
@@ -32,7 +32,7 @@ PaperCut believes the timing is deliberate: "It is likely that this attack is de
 
 ## Why it matters
 
-Most AI cyber stories on this site have been about what models can do in a test, or reporting that relies on anonymous sources. This one is a named company telling its own customers, in writing, to pull servers offline because AI-built attack chains are being used against them. That puts the "AI speeds up hacking" story in a support article that real IT staff have to act on over the holidays.
+Most AI cyber stories on this site have been about what models can do in a test, or reporting that relies on anonymous sources. This one is a named company telling its own customers, in writing, to consider taking exposed servers offline because AI-built attack chains are being used against them. That puts the "AI speeds up hacking" story in a support article that real IT staff have to act on over the holidays.
 
 It also shows the speed problem from both ends. The attackers are using AI to build complex chains and, PaperCut says, to pick apart patches within a day or two. The defense that caught it was also AI-assisted, with Anthropic's researchers using Claude to reproduce the attacks. The window between "fix released" and "fix weaponized" is shrinking, and the people who have to close it are often off work this week.
 
@@ -72,7 +72,7 @@ I landed on Bunker 5, Eyebrow Raised. That's below my older single ratings of 8 
 >
 > **Could move lower if:** the fix ships on time with few confirmed victims, or the technical details show the AI part was minor.
 
-Bunker status: the shovel stays in the garage. If you run a PaperCut server, though, the cable stays out of the wall until Monday night.
+Bunker status: the shovel stays in the garage. If you run an exposed PaperCut server, PaperCut says consider taking it off the internet until Monday night.
 
 ## Sources
 
