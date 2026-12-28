@@ -202,6 +202,8 @@ def load_posts(site: dict) -> list[dict]:
         slug = str(meta.get("slug") or path.stem)
         rating = meta.get("rating")
         rating = None if rating in (None, "") else int(rating)
+        significance = meta.get("significance")
+        significance = None if significance in (None, "") else int(significance)
         date = as_date(meta["date"])
         updated = as_date(meta["updated"]) if meta.get("updated") else None
         body_html = display_body(body, path.suffix)
@@ -228,6 +230,13 @@ def load_posts(site: dict) -> list[dict]:
             "order": int(meta.get("order") or 0),
             "rating": rating,
             "band": band_for(site["bands"], rating),
+            "significance": significance,
+            "significance_band": band_for(site.get("significance_bands") or site["bands"], significance),
+            "risk_direction": meta.get("risk_direction"),
+            "evidence_confidence": meta.get("evidence_confidence"),
+            "personal_action": meta.get("personal_action"),
+            "means_for_you": meta.get("means_for_you"),
+            "legacy_rating": rating is not None and significance is None,
             "kicker": meta.get("type") or meta.get("kicker"),
             "author": meta.get("author") or site["author"],
             "updated_long": long_date(updated) if updated and updated != date else None,
@@ -376,7 +385,7 @@ def build(site: dict, posts: list[dict], pages: dict, dry: bool) -> list[str]:
                 "title": f"{post['title']} | {site['name']}", "description": post["description"],
                 "canonical": post["url"], "og_type": "article", "og_title": post["title"], "og_url": post["url"],
                 "og_image": f"{url}/assets/og/{post['slug']}.png",
-                "og_image_alt": f"{post['title']}" + (f" Bunker Scale rating: {post['rating']}/10, {post['band']['name']}." if post["rating"] is not None else ""),
+                "og_image_alt": f"{post['title']}" + (f" Bunker Rating: {post['rating']}/10, {post['band']['name']}." if post["rating"] is not None else "") + (f" Significance Rating: {post['significance']}/10, {post['significance_band']['name']}." if post.get("significance") is not None else ""),
                 "published": post["date"],
                 "jsonld": [
                     crumbs(site, ("Posts", f"{url}/posts/"), (post["title"], post["url"])),
@@ -463,7 +472,13 @@ def current_reading(site: dict) -> dict | None:
         hd = as_date(h["date"])
         history.append({"date": hd.isoformat(), "date_long": long_date(hd), "value": int(h["value"]),
                         "band": band_for(site["bands"], int(h["value"])), "note": str(h.get("note", ""))})
-    return {"value": value, "band": band_for(site["bands"], value), "as_of": as_of.isoformat(),
+    sig = cr.get("significance_value")
+    sig = None if sig in (None, "") else int(sig)
+    return {"value": value, "band": band_for(site["bands"], value),
+            "significance_value": sig,
+            "significance_band": band_for(site.get("significance_bands") or site["bands"], sig),
+            "significance_deg": needle_deg(sig) if sig is not None else None,
+            "as_of": as_of.isoformat(),
             "as_of_long": long_date(as_of), "direction": cr.get("direction"),
             "summary": str(cr.get("summary", "")).strip(), "deg": needle_deg(value), "history": history}
 

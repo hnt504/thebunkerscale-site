@@ -33,12 +33,17 @@ generated file.** If that happens anyway, the build imports the HTML back into
    date: 2026-10-22
    order: 1
    rating: 7
+   significance: 8
+   risk_direction: Rising
+   evidence_confidence: High
+   personal_action: None
+   means_for_you: One plain sentence on what this means for an ordinary reader.
    slug: ai-agents-knocking-on-the-bank-door
    type: Safety Watch
    description: One or two plain sentences. Used on cards, in search results and in the feed.
    ---
 
-   *Rating as of October 22, 2026: 7/10 · Pay Attention*
+   *Rating as of October 22, 2026: Bunker 7/10 · Pay Attention | Significance 8/10 · Major*
 
    *Optional italic dek.*
 
@@ -46,7 +51,12 @@ generated file.** If that happens anyway, the build imports the HTML back into
    ...
    ```
 
-   - `rating` is a whole number 0 to 10. Leave it out for unrated pieces (like the launch post).
+   - `rating` is the Bunker Rating, 0 to 10: how worried should we be? Leave it out for unrated pieces.
+   - `significance` is the Significance Rating, 0 to 10: how much does this matter?
+     Dual-rated posts also need `risk_direction`, `evidence_confidence`, `personal_action`,
+     and `means_for_you`. The build enforces this.
+   - Posts without `significance` are legacy single-rated posts and show a
+     "Rated before the dual system" note.
    - `type` is the small label above the headline (Safety Watch, Briefing, Launch post).
    - `order` only matters on a day with more than one post: higher shows first. Default 0.
    - `draft: true` keeps a post off the site.
@@ -120,8 +130,9 @@ The post shows a "Rating history" box and an "Updated" date, and the change is l
 
 ## The current reading
 
-The homepage gauge points at one overall reading for the whole AI-risk picture, set in
-`site.yml` under `current_reading` (value, date, direction and a short plain-English summary).
+The homepage gauge points at the overall Bunker reading, set in `site.yml` under
+`current_reading`. Add `significance_value` when Heather sets the overall Significance
+reading; until then the homepage shows the Bunker gauge alone. Heather sets both numbers.
 It's a judgment, not an average of the posts. A weekly look is plenty. When it changes, move the
 old one into `reading_history` with a note, so the Ratings page keeps the record.
 

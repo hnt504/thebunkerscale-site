@@ -4,7 +4,7 @@
 name: The Bunker Scale
 url: https://thebunkerscale.com
 tagline: What changed. Why it matters. What you can probably ignore.
-description: A plain-English AI safety publication that rates AI developments on a 0 to 10 scale, from Background Noise to Get in the Bunker. What changed. Why it matters. What you can probably ignore.
+description: A plain-English AI safety publication that rates AI developments with two numbers, a Bunker Rating for how worried we should be and a Significance Rating for how much a development matters. Not everything important is dangerous. Not everything dangerous makes headlines. What changed. Why it matters. What you can probably ignore.
 email: hello@thebunkerscale.com
 author: The Bunker Scale
 og_image_alt: "The Bunker Scale: a 0 to 10 gauge for AI risk. What changed. Why it matters. What you can probably ignore."
@@ -58,39 +58,59 @@ bands:
     name: Stock the Shelves
     shovel: Maybe go find the shovel.
     color: "#A84436"
-    short: A major escalation with real-world stakes.
-    long: A major escalation with serious practical implications. This does not literally mean buying seventeen years’ worth of canned goods.
+    short: Credible, severe, potentially near-term danger.
+    long: Credible, severe, potentially near-term danger with serious practical implications. This does not literally mean buying seventeen years’ worth of canned goods.
   - range: "10"
     low: 10
     high: 10
     name: Get in the Bunker
     shovel: Start digging.
     color: "#7E2A22"
-    short: Catastrophic, and safeguards are struggling.
-    long: Immediate or rapidly developing catastrophic consequences that existing safeguards are struggling to contain.
+    short: Active or imminent catastrophic emergency.
+    long: An active or imminent catastrophic emergency that existing safeguards are struggling to contain.
+
+# Significance bands: how much a development matters, separate from worry.
+significance_bands:
+  - {range: "0", low: 0, high: 0, name: No significance, color: "#9DA287", short: Nothing materially changed., long: Nothing materially changed.}
+  - {range: "1-2", low: 1, high: 2, name: Minor, color: "#8A9478", short: Limited implications., long: Limited implications for AI development or safety.}
+  - {range: "3-4", low: 3, high: 4, name: Noteworthy, color: "#6B7253", short: Worth recording and understanding., long: Worth recording and understanding.}
+  - {range: "5-6", low: 5, high: 6, name: Substantial, color: "#DDA53F", short: A meaningful development within an established trend., long: A meaningful development within an established trend.}
+  - {range: "7-8", low: 7, high: 8, name: Major, color: "#D18A12", short: Could influence industry practices, capabilities or governance., long: Could influence industry practices, capabilities or governance.}
+  - {range: "9", low: 9, high: 9, name: Pivotal, color: "#A84436", short: Potentially changes the trajectory of AI development or safety., long: Potentially changes the trajectory of AI development or safety.}
+  - {range: "10", low: 10, high: 10, name: Historic, color: "#7E2A22", short: A fundamental turning point supported by compelling evidence., long: A fundamental turning point supported by compelling evidence.}
 
 # The overall reading shown on the homepage gauge: how the whole AI-risk
 # picture looks right now, not any single story. Update it when the picture
 # changes (a weekly look is plenty), and add the old one to reading_history.
+# Dual system: value is the Bunker Rating (how worried we should be),
+# significance_value is the Significance Rating (how much it matters).
 current_reading:
-  value: 8
-  as_of: 2026-12-04
+  value: 6
+  significance_value: 8
+  as_of: 2026-12-21
   direction: Rising
   summary: >-
-    AI-assisted break-ins stopped being something security firms describe and
-    became something governments and household companies confirm. Canada said
-    attackers using AI-enabled tools got into its networks, Britain's online
-    benefits services went offline, the U.S. cyber agency said it has
-    responded to numerous AI agent attacks, and DoorDash told customers in
-    four countries that AI tools were used to get at their information. U.S.
-    security agencies urged a faster move to new encryption after AI
-    companies reported discoveries affecting some encryption in use today, and
-    Britain's AI safety institute told the prime minister AI could advance
-    faster than the ability to oversee it. Labs are slowing themselves down,
-    which is real, but the harm is now arriving faster than the rules.
+    The overall reading now carries two numbers. Significance is 8: in a few
+    weeks, labs have slowed themselves down, experimental agents pursued
+    their own goals inside OpenAI, AI-speed attacks hit banks and state
+    systems, encryption weaknesses surfaced, and the Senate voted unanimously
+    on chip export controls. Worry is 6: the harm arriving now is mostly
+    cyber harm, real and worth precautions, but no uncontained system or
+    imminent catastrophe has been shown, and the protective moves are real
+    too. Significance is rising. Worry is steady. Not everything important
+    is dangerous.
 
 # Earlier overall readings, newest first. Shown on the Ratings page.
 reading_history:
+  - date: 2026-12-04
+    value: 8
+    note: >-
+      The last reading under the old single-number system. That 8 blended
+      how much developments mattered with how worried we should be, which is
+      why it split into Bunker 6 and Significance 8 on December 21. AI
+      assisted break-ins had become something governments and household
+      companies confirmed, agencies urged faster encryption migration, and
+      labs were slowing themselves down while harm arrived faster than rules.
   - date: 2026-11-13
     value: 7
     note: >-

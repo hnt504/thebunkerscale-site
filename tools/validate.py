@@ -32,6 +32,8 @@ def check(site: dict, posts: list[dict], required: list[str]) -> tuple[list[str]
     cr = site.get("current_reading") or {}
     if cr and not 0 <= int(cr.get("value", -1)) <= 10:
         problems.append("site.yml: current_reading value must be 0 to 10")
+    if cr and cr.get("significance_value") not in (None, "") and not 0 <= int(cr["significance_value"]) <= 10:
+        problems.append("site.yml: current_reading significance_value must be 0 to 10")
     if cr and EM_DASH in str(cr.get("summary", "")):
         problems.append("site.yml: the current reading summary contains an em dash")
     for p in posts:
@@ -45,6 +47,14 @@ def check(site: dict, posts: list[dict], required: list[str]) -> tuple[list[str]
             problems.append(f"{name}: needs a description (it's used on cards, in search results and in the feed)")
         if p["rating"] is not None and not 0 <= p["rating"] <= 10:
             problems.append(f"{name}: rating must be 0 to 10, got {p['rating']}")
+        if p.get("significance") is not None:
+            if not 0 <= p["significance"] <= 10:
+                problems.append(f"{name}: significance must be 0 to 10, got {p['significance']}")
+            for field in ("risk_direction", "evidence_confidence", "personal_action", "means_for_you"):
+                if not p.get(field):
+                    problems.append(f"{name}: dual-rated posts need a {field} field")
+                elif EM_DASH in str(p[field]) or SIGNAL.search(str(p[field])):
+                    problems.append(f"{name}: {field} breaks a house rule (em dash or the banned word)")
 
         text = " ".join([p["title"], p["description"], _text(p["body_html"])])
         if EM_DASH in text:
@@ -61,7 +71,7 @@ def check(site: dict, posts: list[dict], required: list[str]) -> tuple[list[str]
         if p["rating"] is None:
             continue
         body = p["body_html"]
-        if not re.search(r"Rating as of [A-Z][a-z]+ \d{1,2}, \d{4}: \d{1,2}/10", _text(body)):
+        if not re.search(r"Rating as of [A-Z][a-z]+ \d{1,2}, \d{4}: (Bunker )?\d{1,2}/10", _text(body)):
             problems.append(f"{name}: rated posts need a 'Rating as of <Month D, YYYY>: X/10 · Band' line near the top")
         heads = [re.sub(r"\s+", " ", _text(h)).strip() for h in re.findall(r"<h2[^>]*>([\s\S]*?)</h2>", body)]
         heads = [h.replace("’", "'") for h in heads]

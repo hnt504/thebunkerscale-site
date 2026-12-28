@@ -1,6 +1,6 @@
 # {{ site.name }}
 
-> {{ site.name }} is a plain-English AI safety blog and newsletter for ordinary readers. It rates major AI developments on a 0 to 10 scale ("from 0 to 'start digging'") and explains what changed, why it matters, and what you can probably ignore. Ratings are a temperature check on the evidence, not a probability of catastrophe, and they can change when the evidence changes.
+> {{ site.name }} is a plain-English AI safety blog and newsletter for ordinary readers. It rates major AI developments with two 0 to 10 numbers: a Bunker Rating for how worried we should be ("from 0 to 'start digging'") and a Significance Rating for how much a development matters. Not everything important is dangerous. Not everything dangerous makes headlines. Stay informed. Not alarmed. and explains what changed, why it matters, and what you can probably ignore. Ratings are a temperature check on the evidence, not a probability of catastrophe, and they can change when the evidence changes.
 
 Key facts:
 - Name: {{ site.name }}
@@ -13,11 +13,15 @@ Key facts:
 - Feed: {{ site.url }}/rss.xml
 - Newsletter: [Subscribe on beehiiv]({{ site.beehiiv.subscribe_url }})
 
-## The scale
+## The Bunker Rating (how worried should we be)
 {% for b in site.bands %}- {{ b.range }}: {{ b.name }}. {{ b.long }}
 {% endfor %}
+## The Significance Rating (how much it matters)
+{% for b in site.significance_bands %}- {{ b.range }}: {{ b.name }}. {{ b.long }}
+{% endfor %}Posts rated before the dual system show a single legacy rating.
+
 {% if reading %}## Current overall reading
-{{ reading.value }}/10, {{ reading.band.name }} (as of {{ reading.as_of }}). {{ reading.summary }}
+Bunker {{ reading.value }}/10, {{ reading.band.name }}{% if reading.significance_value is not none %}; Significance {{ reading.significance_value }}/10, {{ reading.significance_band.name }}{% endif %} (as of {{ reading.as_of }}). {{ reading.summary }}
 
 {% endif %}## Pages
 - [About The Bunker Scale]({{ site.url }}/about/)
@@ -28,5 +32,5 @@ Key facts:
 - [Privacy]({{ site.url }}/privacy/)
 
 ## Posts (newest first)
-{% for p in posts %}- [{{ p.title }}]({{ p.url }}) ({{ p.date }}{% if p.rating is not none %}, rated {{ p.rating }}/10{% endif %}): {{ p.description }}
+{% for p in posts %}- [{{ p.title }}]({{ p.url }}) ({{ p.date }}{% if p.rating is not none %}, Bunker {{ p.rating }}/10{% if p.significance is not none %}, Significance {{ p.significance }}/10{% endif %}{% endif %}): {{ p.description }}
 {% endfor %}

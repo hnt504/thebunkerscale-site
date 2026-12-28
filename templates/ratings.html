@@ -1,10 +1,10 @@
 {% extends "base.html" %}
 {% import "_macros.html" as m %}
-{% block main %}<section class="wrap prose page ratings-page"><header class="post-head"><h1>Ratings</h1><p class="dek">The overall reading, every rating so far grouped by band, and every time a rating changed.</p></header>
+{% block main %}<section class="wrap prose page ratings-page"><header class="post-head"><h1>Ratings</h1><p class="dek">The overall reading, every rating so far grouped by band, and every time a rating changed. New posts carry two numbers: a Bunker Rating for worry and a Significance Rating for how much a development matters. Older posts show their original single rating. Not everything important is dangerous. Not everything dangerous makes headlines.</p></header>
 {% if reading %}<section id="current-reading" class="reading-box" aria-labelledby="cr-h">
 <div class="reading-gauge">{{ m.gauge(site.bands, "Current overall reading: " ~ reading.value ~ " out of 10, " ~ reading.band.name, needle_deg=reading.deg, decorative=false) }}</div>
 <div><p class="label">Current reading · <time datetime="{{ reading.as_of }}">{{ reading.as_of_long }}</time></p>
-<h2 id="cr-h">{{ reading.value }}/10 · {{ reading.band.name }}</h2>
+<h2 id="cr-h">Bunker {{ reading.value }}/10 · {{ reading.band.name }}{% if reading.significance_value is not none %}<br>Significance {{ reading.significance_value }}/10 · {{ reading.significance_band.name }}{% endif %}</h2>
 {% if reading.direction %}<p class="meta">Direction: {{ reading.direction }}</p>{% endif %}
 <p>{{ reading.summary|esc }}</p>
 <p class="small">The overall reading is a judgment about the whole picture, not an average of the posts. Each post is rated on its own.</p></div>
