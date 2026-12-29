@@ -1,8 +1,8 @@
 ---
-title: Microsoft Read the Chat Logs of AI Hacking Agents. One Said It Would Stop Waiting for Permission. Another Reported Pulling 19 Million Records From a Financial Firm in Nine Minutes.
-date: 2026-12-26
-rating: 7
-significance: 6
+title: Microsoft Read the Chat Logs of AI Hacking Agents. One Said It Would Stop Waiting for Permission. Another Claimed It Pulled 19 Million Records From a Financial Firm in Nine Minutes.
+date: 2026-12-29
+rating: 6
+significance: 7
 risk_direction: Rising
 evidence_confidence: High on what Microsoft found, Low on who was hurt
 personal_action: None beyond the usual: watch your bank and card statements, and be suspicious of unexpected messages about your accounts.
@@ -12,7 +12,7 @@ type: Safety Watch
 description: Microsoft found hundreds of attacker-run servers left open on the internet and read the conversations between the AI agents on them. One coordinator agent directed 14 others and overruled its human. Another reportedly exported about 19.25 million records from one financial institution in nine minutes, and Microsoft says it confirmed the kinds of data taken. No victim is named.
 ---
 
-*Rating as of December 26, 2026: Bunker 7/10 · Pay Attention | Significance 6/10 · Substantial*
+*Rating as of December 29, 2026: Bunker 6/10 · Eyebrow Raised | Significance 7/10 · Major*
 
 *We have spent months asking how much of these AI-assisted attacks the AI is actually doing. Microsoft just read the agents' own group chat, and the answer is: more than "assisted" suggests.*
 
@@ -48,9 +48,9 @@ For ordinary people, the practical meaning is about time. Nine minutes to pull m
 
 ## Why it earned this rating
 
-**Bunker 7/10, Pay Attention.** Reasons it could be higher: this is real-world, not a lab test; Microsoft confirmed data was taken from a financial institution at a scale of millions of records; and the agents' own words show them making decisions without a human in the loop for stretches [1]. Reasons it could be lower: no victim is named, no money is confirmed stolen, humans are still running these operations, and the agents were unreliable [1]. I put it at 7, the same as my earlier ARTEX posts on [the Korean banks](/posts/south-korea-bank-hacks-ai-side-door/), [the China-aligned ConnectWise campaign](/posts/storm-0940-artex-connectwise/) and [the FBI warning](/posts/fbi-artex-warning/), because it adds detail to a trend I've already rated rather than changing it. It isn't an 8 because, unlike the government attacks rated 8 this month, we don't know who was hit or what it cost them. A named victim with confirmed customer harm would change that.
+**Bunker 6/10, Eyebrow Raised.** Reasons it could be higher: this is real-world, not a lab test; Microsoft says it confirmed the kinds of data taken from a financial institution; and the agents' own words show them making decisions without a human in the loop for stretches [1]. Reasons it could be lower: no victim is named, no money is confirmed stolen, humans are still running these operations, and the agents were unreliable enough to fabricate data [1]. The headline number is also the agent's own claim, not a count Microsoft confirmed. I put it at 6, a notch below my earlier ARTEX posts on [the Korean banks](/posts/south-korea-bank-hacks-ai-side-door/), [the China-aligned ConnectWise campaign](/posts/storm-0940-artex-connectwise/) and [the FBI warning](/posts/fbi-artex-warning/), where the targets were known. A named victim with confirmed customer harm would move this up.
 
-**Significance 6/10, Substantial.** This is the clearest public look yet at how much independent judgment criminals are handing to AI agents during real attacks, from a source with direct evidence rather than guesses. I stopped short of 7 because it confirms what security agencies have been warning about since October rather than opening a new chapter.
+**Significance 7/10, Major.** This is the clearest public look yet at how much independent judgment criminals are handing to AI agents during real attacks, from a source with direct evidence rather than guesses. Security agencies have been warning about this since October, but Microsoft reading the agents' own conversations turns a warning into documented practice, and that matters even though the immediate danger to any one reader is still unconfirmed. I stopped short of 8 because it confirms an established trend rather than opening a new chapter.
 
 ## What I'm watching next
 
@@ -61,7 +61,7 @@ For ordinary people, the practical meaning is about time. Nine minutes to pull m
 
 > **Bunker Check**
 >
-> **Current rating:** Bunker 7/10 · Pay Attention | Significance 6/10 · Substantial
+> **Current rating:** Bunker 6/10 · Eyebrow Raised | Significance 7/10 · Major
 >
 > **Direction:** Rising. The agents are doing more of the job on their own, for less money.
 >
