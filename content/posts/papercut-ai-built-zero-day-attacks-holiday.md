@@ -3,20 +3,23 @@ title: PaperCut Says AI-Built Attacks Are Hitting Customers' Print Servers. It S
 date: 2026-12-27
 rating: 5
 significance: 5
-risk_direction: Rising
+risk_direction: Mixed
 evidence_confidence: Medium
 personal_action: Only if your organization runs a PaperCut NG or MF server
-means_for_you: If you don't look after a PaperCut print server, nothing changes for you today; if your workplace or school uses one, make sure whoever runs IT has seen PaperCut's notice before they log off for the holidays.
+means_for_you: If you don't look after a PaperCut print server, nothing changes for you; if your workplace or school uses one, the fix is out now and whoever runs IT should install it before attackers work backward from it.
 slug: papercut-ai-built-zero-day-attacks-holiday
 type: Safety Watch
-description: PaperCut says attackers are using complex AI-generated attack chains against internet-facing NG/MF print servers before a fix exists, and that Anthropic's security researchers helped spot it. The fix is due December 28 (US time). Until then, PaperCut says to consider taking internet-facing servers off the internet.
+updated: 2026-12-29
+description: PaperCut says attackers used complex AI-generated attack chains against internet-facing NG/MF print servers before a fix existed, and that Anthropic's security researchers helped spot it. The fix shipped on schedule on December 28 (US time), and PaperCut warns attackers typically turn fixes into new attacks within 24 to 48 hours.
 ---
 
-*Rating as of December 27, 2026: Bunker 5/10 · Eyebrow Raised | Significance 5/10 · Substantial*
+*Rating as of December 29, 2026: Bunker 5/10 · Eyebrow Raised | Significance 5/10 · Substantial*
 
 *This isn't a lab test. A real software vendor is telling real customers that AI-built attacks are hitting them right now, timed for when the IT staff are away. One caveat up front: Anthropic has not confirmed any of this in its own words, no victims have been named, and the AI claim rests on PaperCut's account of confidential briefings.*
 
 ## What changed
+
+**Update, December 29, 2026:** The fix shipped on schedule. PaperCut's notice now reads "PaperCut NG/MF 26.0.8 and 25.0.15 are now available," released at 23:00 UTC on December 28 [1][4]. The security firm Tenable, summarizing PaperCut's new bulletin, lists seven newly disclosed flaws, two of them rated critical, and two of the seven credited to Anthropic's threats team "assisted by Claude" [4]. Tenable reports that PaperCut knows of a small number of attacks chaining up to four of the flaws, and that PaperCut hasn't said which of the seven were used [4]. I couldn't open PaperCut's new bulletin myself in this run, so the flaw list here rests on Tenable's summary. Still no victim count, no named victims, and no public evidence of the AI part; as of December 28, CISA hadn't added the new flaws to its known-exploited list [4]. PaperCut's own warning now applies in reverse: it says attackers typically turn a fix into a working attack within 24 to 48 hours, so unpatched servers are most exposed this week [1]. Tenable also notes the update won't clean up a server that was already broken into [4]. If you run one: patch, then check for the warning signs PaperCut lists. I'm holding the rating at 5 for now (see the Bunker Check).
 
 On December 24, PaperCut, which makes the NG and MF software organizations use to run their printers, posted an urgent notice to customers [1]. "We are aware of targeted exploitation of servers that can be reached from the internet," it says [1]. A zero-day attack is one that uses a flaw before a fix exists, and that's the situation here: the fix isn't out yet.
 
@@ -66,16 +69,17 @@ I landed on Bunker 5, Eyebrow Raised. That's below my older single ratings of 8 
 >
 > **Current rating:** Bunker 5/10 · Eyebrow Raised | Significance 5/10 · Substantial
 >
-> **Direction:** Rising. AI-built attacks against a widely used product, timed for the holidays, with the fix still days away.
+> **Direction:** Mixed. The fix shipped on time, which is the good half of my "could move lower" test. The other half, few confirmed victims, can't be judged yet: the 24-to-48-hour window PaperCut warned about is open right now. I'll revisit once it closes.
 >
 > **Could move higher if:** confirmed breaches turn up at sensitive organizations, the patch is weaponized at scale within days, or the same AI-built approach shows up against other vendors.
 >
 > **Could move lower if:** the fix ships on time with few confirmed victims, or the technical details show the AI part was minor.
 
-Bunker status: the shovel stays in the garage. If you run an exposed PaperCut server, PaperCut says consider taking it off the internet until Monday night.
+Bunker status: the shovel stays in the garage. If you run a PaperCut server, the fix is out: install it now, and keep it off the open internet until you have.
 
 ## Sources
 
 1. PaperCut, "Advance notice - PaperCut NG/MF security update scheduled for Tuesday, 29 December 2026," published December 24, 2026 (AEDT). https://www.papercut.com/kb/Main/advance-notice-papercut-ng-mf-security-update-scheduled-for-tuesday-29-december-2026/ (primary source)
 2. Field Effect, "Active exploitation of zero-day vulnerabilities in NG/MF servers," December 24, 2026. https://fieldeffect.com/blog/active-exploitation-of-zero-day-vulnerabilities-in-ngmf-servers
 3. PaperCut, "PaperCut NG/MF Security Bulletin (10 Dec 2026)." https://www.papercut.com/kb/Main/security-bulletin-dec-2026/
+4. Tenable, "Frequently Asked Questions About PaperCut NG/MF Zero-Day Vulnerabilities," published December 24, 2026, updated December 28, 2026. https://tenable.com/blog/frequently-asked-questions-about-papercut-ngmf-zero-day-vulnerabilities
