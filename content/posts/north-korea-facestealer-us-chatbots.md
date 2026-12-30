@@ -1,8 +1,8 @@
 ---
-title: North Korean Hackers Used Gemini, ChatGPT, Claude and Grok at Almost Every Step of a Scheme the FBI Ties to $400 Million in Stolen Crypto
-date: 2026-12-27
+title: North Korean Hackers Used Gemini, ChatGPT, Claude and Grok Through a $400 Million Fake-Video-Call Scheme, the Journal Found
+date: 2026-12-30
 rating: 5
-significance: 5
+significance: 6
 risk_direction: Steady
 evidence_confidence: High that the scheme is real and the FBI's figure stands; Medium on the AI details, which come from the Journal's reading of the hackers' own data and haven't been independently checked
 personal_action: If someone you know invites you to a video call and then says you need to install an update or click a fix before they can hear you, hang up and reach them another way first.
@@ -12,7 +12,7 @@ type: Safety Watch
 description: The Wall Street Journal reviewed data from servers run by North Korea's "FaceStealer" hacking ring and found the operators using American AI chatbots to build malware, set up fake meetings, sort stolen files and profile victims. The FBI ties the scheme to more than $400 million stolen. People directed every step, and Anthropic and OpenAI say they shut down linked accounts earlier this year.
 ---
 
-*Rating as of December 27, 2026: Bunker 5/10 · Eyebrow Raised | Significance 5/10 · Substantial*
+*Rating as of December 30, 2026: Bunker 5/10 · Eyebrow Raised | Significance 6/10 · Substantial*
 
 *We already knew North Korea's hackers were stealing crypto with fake video calls. What's new is a look inside their browser history, and it's full of the same chatbots the rest of us use.*
 
@@ -67,7 +67,7 @@ On the side of a lower number:
 - The AI did work skilled hackers can do without it. Nobody shows it changed what kind of attack this was.
 - The AI details haven't been independently confirmed [3].
 
-I put this at **Bunker 5 · Eyebrow Raised**. It sits just below the [Moscow recruitment scheme](/posts/ai-tools-ran-russian-war-recruitment-scheme/) at 6, which was rated before the dual system and involved people being steered toward a war. It's well below cases where AI agents ran intrusions with less human hands-on work, like [Vapor Panda's agents against government ministries](/posts/vapor-panda-ai-agents-government-ministries/) at 7. If you'd go higher because of the dollar figure, that's fair; what held me at 5 is that the money would likely have been stolen with or without the chatbots. **Significance 5 · Substantial** because it's the clearest public record yet of how a state hacking group actually uses consumer AI, and it puts real pressure on safeguards that work one company at a time.
+I put this at **Bunker 5 · Eyebrow Raised**. It sits just below the [Moscow recruitment scheme](/posts/ai-tools-ran-russian-war-recruitment-scheme/) at 6, which was rated before the dual system and involved people being steered toward a war. It's well below cases where AI agents ran intrusions with less human hands-on work, like [Vapor Panda's agents against government ministries](/posts/vapor-panda-ai-agents-government-ministries/) at 7. If you'd go higher because of the dollar figure, that's fair; what held me at 5 is that the money would likely have been stolen with or without the chatbots. **Significance 6 · Substantial** because it's the clearest public record yet of how a state hacking group actually uses consumer AI, and it puts real pressure on safeguards that work one company at a time.
 
 ## What I'm watching next
 
@@ -77,7 +77,7 @@ I put this at **Bunker 5 · Eyebrow Raised**. It sits just below the [Moscow rec
 - **Copycats.** Whether the fake-video-call trick spreads beyond crypto workers to ordinary people.
 
 > **Bunker Check**
-> **Current rating:** Bunker 5/10 · Eyebrow Raised | Significance 5/10 · Substantial
+> **Current rating:** Bunker 5/10 · Eyebrow Raised | Significance 6/10 · Substantial
 > **Direction:** Steady
 > **Could move higher if:** evidence shows the AI did something the hackers couldn't have done themselves, or the same playbook starts hitting ordinary people at scale.
 > **Could move lower if:** the labs show coordinated detection that shuts operators out across providers, or the AI details turn out to be overstated.
