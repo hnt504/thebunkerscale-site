@@ -4,17 +4,21 @@ date: 2026-12-21
 rating: 2
 significance: 7
 risk_direction: Protective
-evidence_confidence: High on Senate passage, Medium on final contents
+evidence_confidence: High on Senate and House passage, Medium on final contents
 personal_action: None
-means_for_you: Nothing for you to do. If this becomes law, it makes it harder for advanced AI chips and know-how to be diverted to places the United States does not want them.
+means_for_you: Nothing for you to do. Once this becomes law, it makes it harder for advanced AI chips and know-how to be diverted to places the United States does not want them.
 slug: senate-ai-export-control-package
 type: Safety Watch
-description: The US Senate unanimously passed a package of AI chip export-control bills on December 20. The House and the president still have to act before any of it becomes law.
+description: The Senate passed a package of AI chip export-control bills on December 20 and the House passed S.6088 by 331 to 0 on December 21. On December 27 President Trump said he would not sign it but would let it move forward, and the Associated Press reports it becomes law on January 1 without his signature.
 ---
 
-*Rating as of December 21, 2026: Bunker 2/10 · Background Noise | Significance 7/10 · Major*
+*Rating as of December 30, 2026: Bunker 2/10 · Background Noise | Significance 7/10 · Major*
 
 *A protective story, and a useful test of the new ratings: this matters a lot and should worry you very little.*
+
+**Update, December 30, 2026:** President Donald Trump said on December 27 that he will not sign the Export Controls Modernization Act, but will let it take effect anyway. In a social media post he wrote: "I am not going to sign the Export Controls Modernization Act of 2026 because it is not necessary, and does serious damage to our relationship with China," and "Therefore, I will allow this misguided Legislation to move forward" [6]. The Associated Press reports the export controls "will become law on Jan. 1" without his signature [6]. Earlier in the week he had told NBC News he would sign it [6]. The ratings stay where they are: this is still a protective move, and it is about to be law rather than a bill waiting on a signature.
+
+**Update, December 21, 2026:** The House passed S.6088, the Export Controls Modernization Act of 2026, by 331 to 0 under suspension of the rules, clearing the two-thirds bar with 101 members not voting [4]. That clears Congress. It does not make the package law. It now goes to President Donald Trump, and a presidential signature is still required before any of it takes effect [5].
 
 ## What changed
 
@@ -22,7 +26,7 @@ On December 20, the US Senate unanimously passed a package of export-control leg
 
 Kim's statement urges the House to pass the package immediately, which tells you the most important status fact: this is not yet law [1]. Secondary reporting identifies the vehicle as S.6088, passed by unanimous consent on December 20 with no roll-call vote, with a House suspension vote scheduled for the afternoon of December 21 that would need a two-thirds majority, and a presidential signature still required after that [2] [3].
 
-**Not confirmed.** Coverage differs slightly on every attached piece, so the final contents should be reconciled against the bill text before anyone treats the list above as complete. House and presidential action had not happened as of this writing and should be rechecked live.
+**Not confirmed.** Coverage differs slightly on every attached piece, so the final contents should be reconciled against the bill text before anyone treats the list above as complete. Presidential action had not happened as of this update. (Update, December 30: it now has. See the top of the post.)
 
 ## Why it matters
 
@@ -32,7 +36,7 @@ Unanimous Senate passage also matters as governance. This is concrete legislativ
 
 ## What you can probably ignore
 
-**"Congress just passed sweeping AI safety laws."** No. This is an export-control package, it has passed one chamber, and it is not enacted law [1].
+**"Congress just passed sweeping AI safety laws."** No. This is an export-control package, it has passed both chambers, and the AP reports it becomes law on January 1 without the president's signature [1] [4] [6].
 
 **"Unanimous means everyone agrees on AI policy."** Unanimous consent on chip controls says little about agreement on domestic AI rules, where the fights are still very much alive.
 
@@ -46,7 +50,7 @@ Significance 7, because unanimous Senate passage of a five-bill export-control p
 
 ## What I'm watching next
 
-The House vote scheduled for the afternoon of December 21 and whether it clears the two-thirds bar [2]. The final bill text, reconciled piece by piece. Presidential action. And, if it becomes law, the first enforcement actions, which will say more than the press releases.
+January 1, when the AP reports the package becomes law. The final bill text, reconciled piece by piece. And, if it becomes law, the first enforcement actions, which will say more than the press releases.
 
 > **Bunker Check**
 >
@@ -65,3 +69,6 @@ Bunker status: door open, shovel in the garage, chips counted.
 1. Senator Andy Kim, "Senator Kim Leads Passage of Critical Export Control Legislation," December 20, 2026. https://www.kim.senate.gov/press_release/senator-kim-leads-passage-of-critical-export-control-legislation/ (primary source)
 2. Associated Press, "Congress rushes to tighten AI export controls in aftermath of Nvidia investigations," December 21, 2026. https://apnews.com/article/154d0d0aa1d72b540fdd49ca5e1e7cac
 3. Reuters via Investing.com, "US Senate passes export-control legislation amid Nvidia concerns," December 21, 2026. https://www.investing.com/news/stock-market-news/us-senate-passes-exportcontrol-legislation-amid-nvidia-concerns-5097233
+4. Office of the Clerk, U.S. House of Representatives, Roll Call 382, S.6088, Export Controls Modernization Act, December 21, 2026. https://clerk.house.gov/Votes/2026382 (primary source)
+5. Reuters, "US House of Representatives approves chips export-control legislation," December 21, 2026. https://www.reuters.com/world/us-house-representatives-approves-chips-export-control-legislation-2026-12-21/
+6. Seung Min Kim and Will Weissert, Associated Press, "Trump says he won't sign chips export control bill but it can become law without him," December 27, 2026, via FOX19. https://www.fox19.com/2026/12/27/trump-says-he-wont-sign-chips-export-control-bill-it-can-become-law-without-him/
